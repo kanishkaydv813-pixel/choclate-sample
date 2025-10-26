@@ -1,0 +1,1001 @@
+Order ID,Order Date,Region,Country,Store,Product Name,Category,Sub-Category,Quantity,Unit Price,Sales,Profit,Promotion,Channel,Customer Segment
+CH20220001,2023-08-24,East,Canada,Store_041,Premium Coconut Truffle,White,Boxes,12,11.74,140.88,52.88,Buy1Get1,In-store,Consumer
+CH20220002,2022-05-23,East,Australia,Store_003,Premium Caramel Bite,Milk,Bars,4,5.36,21.44,-1.52,Clearance,Online,Corporate
+CH20220003,2022-07-26,West,UK,Store_025,Silky Almond Box,White,Gifts,3,1.4,4.2,1.62,Summer Sale,In-store,Consumer
+CH20220004,2024-01-29,West,USA,Store_023,Crunchy Orange Box,Milk,Bars,10,6.16,61.6,3.21,None,In-store,Consumer
+CH20220005,2022-12-17,East,Australia,Store_035,Premium Sea Salt Truffle,Dark,Truffles,7,18.67,130.69,-3.95,None,In-store,Consumer
+CH20220006,2023-07-07,East,Australia,Store_041,Silky Coconut Truffle,Dark,Gifts,1,23.73,23.73,-0.0,None,In-store,Consumer
+CH20220007,2023-04-15,East,UK,Store_003,Silky Hazelnut Truffle,Milk,Bars,4,18.54,74.16,-1.09,None,Online,Retailer
+CH20220008,2023-10-07,North,Australia,Store_014,Silky Mint Truffle,Milk,Truffles,3,24.41,73.23,3.83,None,Online,Consumer
+CH20220009,2023-06-27,North,USA,Store_009,Crunchy Coconut Bar,White,Seasonal,5,4.36,21.8,3.22,None,Online,Consumer
+CH20220010,2024-05-27,West,Germany,Store_038,Premium Coconut Truffle,Dark,Boxes,9,20.15,181.35,10.13,None,In-store,Consumer
+CH20220011,2024-10-07,South,India,Store_006,Classic Mint Bite,Dark,Boxes,11,29.11,320.21,92.08,Loyalty Offer,Online,Consumer
+CH20220012,2024-05-14,North,India,Store_039,Premium Raisin Bite,Milk,Seasonal,8,27.72,221.76,-12.36,None,In-store,Consumer
+CH20220013,2024-12-19,Central,Canada,Store_017,Classic Hazelnut Truffle,White,Bars,11,12.15,133.65,4.77,Summer Sale,In-store,Consumer
+CH20220014,2023-07-01,Central,Australia,Store_050,Premium Strawberry Truffle,Dark,Gifts,7,16.65,116.55,-3.44,Summer Sale,In-store,Retailer
+CH20220015,2022-11-20,West,India,Store_030,Crunchy Coffee Bundle,White,Gifts,9,23.35,210.15,-0.13,None,Online,Corporate
+CH20220016,2023-01-01,South,India,Store_033,Crunchy Sea Salt Bar,Milk,Seasonal,10,22.09,220.9,63.1,None,In-store,Consumer
+CH20220017,2023-02-12,Central,UK,Store_010,Crunchy Raisin Bar,Dark,Seasonal,9,26.0,234.0,49.53,None,In-store,Consumer
+CH20220018,2022-01-02,North,UK,Store_039,Silky Mint Bar,Dark,Bars,6,10.3,61.8,16.36,Holiday Promo,Online,Consumer
+CH20220019,2023-09-22,South,India,Store_016,Premium Sea Salt Box,White,Bars,2,4.29,8.58,2.2,Summer Sale,In-store,Corporate
+CH20220020,2024-09-22,South,Canada,Store_005,Crunchy Raisin Box,Dark,Boxes,11,15.22,167.42,27.02,None,In-store,Consumer
+CH20220021,2024-08-31,North,USA,Store_036,Premium Almond Truffle,White,Seasonal,7,1.72,12.04,2.63,None,In-store,Retailer
+CH20220022,2023-03-10,East,Australia,Store_035,Crunchy Mint Box,Dark,Gifts,7,8.08,56.56,5.95,Summer Sale,In-store,Consumer
+CH20220023,2024-02-04,South,Canada,Store_029,Silky Almond Bar,Dark,Boxes,4,9.26,37.04,-0.72,Clearance,Online,Consumer
+CH20220024,2022-05-12,Central,India,Store_022,Crunchy Hazelnut Bar,White,Boxes,10,26.25,262.5,79.23,None,Online,Consumer
+CH20220025,2023-03-28,North,India,Store_001,Crunchy Coffee Box,White,Bars,4,24.38,97.52,33.94,None,In-store,Consumer
+CH20220026,2022-05-19,East,UK,Store_003,Classic Almond Bite,White,Boxes,5,13.27,66.35,20.5,Clearance,In-store,Consumer
+CH20220027,2024-09-21,North,Canada,Store_014,Classic Coffee Bite,White,Seasonal,10,12.99,129.9,1.44,None,In-store,Retailer
+CH20220028,2024-08-26,South,Germany,Store_016,Silky Hazelnut Bundle,Dark,Bars,2,10.24,20.48,3.26,Buy1Get1,In-store,Retailer
+CH20220029,2024-06-01,West,Germany,Store_023,Silky Caramel Bar,Milk,Bars,11,28.9,317.9,8.23,None,In-store,Consumer
+CH20220030,2022-07-21,South,Germany,Store_004,Crunchy Strawberry Box,Milk,Bars,4,1.88,7.52,1.54,None,In-store,Consumer
+CH20220031,2023-01-28,North,Canada,Store_013,Silky Sea Salt Bundle,Dark,Truffles,3,27.32,81.96,1.62,None,In-store,Retailer
+CH20220032,2023-07-25,West,USA,Store_030,Classic Almond Bundle,Milk,Seasonal,2,7.87,15.74,3.72,Summer Sale,In-store,Corporate
+CH20220033,2022-04-14,Central,Canada,Store_042,Classic Hazelnut Bite,Dark,Boxes,3,11.54,34.62,7.48,Holiday Promo,In-store,Consumer
+CH20220034,2024-04-12,East,Germany,Store_032,Premium Hazelnut Bundle,Milk,Bars,3,25.19,75.57,4.56,None,In-store,Consumer
+CH20220035,2024-02-16,North,Germany,Store_001,Premium Almond Truffle,Milk,Gifts,7,20.58,144.06,-13.21,None,In-store,Consumer
+CH20220036,2024-09-23,Central,USA,Store_010,Premium Mint Bar,Dark,Bars,10,5.89,58.9,14.46,None,Online,Consumer
+CH20220037,2022-05-05,West,UK,Store_048,Classic Sea Salt Bundle,Dark,Seasonal,8,10.76,86.08,-3.72,Clearance,Online,Consumer
+CH20220038,2024-10-26,South,USA,Store_034,Classic Sea Salt Bundle,White,Bars,3,20.07,60.21,18.58,Holiday Promo,In-store,Consumer
+CH20220039,2022-05-21,North,India,Store_039,Crunchy Orange Truffle,Dark,Truffles,2,3.52,7.04,2.45,Clearance,Online,Consumer
+CH20220040,2023-05-20,West,Canada,Store_038,Classic Sea Salt Bar,White,Bars,7,11.0,77.0,20.25,Clearance,Online,Corporate
+CH20220041,2024-12-06,South,UK,Store_021,Premium Hazelnut Truffle,White,Gifts,4,19.55,78.2,-4.53,None,Online,Consumer
+CH20220042,2023-06-28,Central,USA,Store_026,Crunchy Orange Box,White,Gifts,8,1.07,8.56,-0.42,Buy1Get1,In-store,Consumer
+CH20220043,2023-10-10,North,India,Store_049,Classic Hazelnut Truffle,Milk,Seasonal,10,16.82,168.2,41.37,Buy1Get1,In-store,Corporate
+CH20220044,2022-07-24,South,Canada,Store_005,Premium Hazelnut Bundle,White,Gifts,3,7.73,23.19,1.45,Buy1Get1,Online,Wholesale
+CH20220045,2023-12-16,South,USA,Store_005,Premium Coconut Bundle,Milk,Boxes,8,20.0,160.0,29.46,None,In-store,Consumer
+CH20220046,2023-09-12,East,Australia,Store_040,Silky Strawberry Bar,Dark,Seasonal,5,7.92,39.6,15.31,None,Online,Consumer
+CH20220047,2022-08-01,North,UK,Store_009,Classic Mint Bundle,Dark,Seasonal,3,24.01,72.03,10.9,Holiday Promo,In-store,Consumer
+CH20220048,2023-07-12,North,Canada,Store_019,Premium Hazelnut Bite,White,Gifts,4,21.9,87.6,3.54,None,Online,Consumer
+CH20220049,2023-06-25,South,Germany,Store_033,Premium Sea Salt Bundle,Dark,Bars,11,28.26,310.86,117.18,Clearance,In-store,Consumer
+CH20220050,2024-05-17,Central,India,Store_018,Classic Hazelnut Bar,Milk,Boxes,11,27.91,307.01,35.03,Loyalty Offer,Online,Wholesale
+CH20220051,2023-06-21,West,Australia,Store_011,Silky Sea Salt Bite,White,Truffles,9,9.4,84.6,7.83,Clearance,In-store,Consumer
+CH20220052,2022-01-20,Central,India,Store_008,Crunchy Mint Box,Dark,Seasonal,1,17.06,17.06,6.28,Buy1Get1,In-store,Consumer
+CH20220053,2024-01-27,West,Canada,Store_038,Classic Strawberry Truffle,Milk,Boxes,1,18.76,18.76,7.41,None,In-store,Wholesale
+CH20220054,2023-09-24,South,India,Store_024,Premium Coconut Box,Dark,Boxes,11,22.43,246.73,61.31,Buy1Get1,In-store,Consumer
+CH20220055,2022-07-30,West,Canada,Store_023,Silky Hazelnut Bundle,White,Boxes,4,24.43,97.72,29.81,Clearance,Online,Consumer
+CH20220056,2022-11-29,North,Germany,Store_012,Classic Caramel Box,Dark,Gifts,7,15.44,108.08,32.33,Holiday Promo,Online,Corporate
+CH20220057,2023-05-24,Central,USA,Store_018,Crunchy Mint Bundle,Dark,Truffles,1,26.79,26.79,1.85,None,In-store,Consumer
+CH20220058,2024-08-21,South,USA,Store_015,Silky Almond Truffle,Milk,Gifts,4,1.85,7.4,0.98,None,In-store,Consumer
+CH20220059,2023-04-02,North,Australia,Store_002,Classic Raisin Bundle,Milk,Gifts,5,1.69,8.45,-0.69,Summer Sale,In-store,Consumer
+CH20220060,2022-05-23,Central,UK,Store_050,Premium Strawberry Bundle,White,Seasonal,7,16.05,112.35,32.02,None,Online,Consumer
+CH20220061,2023-11-10,North,India,Store_002,Premium Almond Box,Dark,Seasonal,5,2.31,11.55,1.91,None,Online,Corporate
+CH20220062,2022-03-20,North,Canada,Store_007,Silky Sea Salt Box,Milk,Gifts,7,29.29,205.03,32.43,None,Online,Consumer
+CH20220063,2024-11-13,Central,Germany,Store_008,Silky Raisin Truffle,Dark,Gifts,1,13.62,13.62,-0.83,None,Online,Wholesale
+CH20220064,2024-06-12,North,Canada,Store_001,Silky Strawberry Truffle,White,Boxes,6,21.12,126.72,13.24,None,In-store,Consumer
+CH20220065,2024-06-02,South,Australia,Store_005,Premium Coffee Bundle,White,Gifts,11,16.84,185.24,47.66,Buy1Get1,In-store,Retailer
+CH20220066,2022-09-13,North,UK,Store_047,Silky Mint Bundle,Milk,Truffles,6,22.35,134.1,23.76,Holiday Promo,In-store,Consumer
+CH20220067,2024-04-04,West,UK,Store_045,Silky Coconut Box,Dark,Boxes,7,11.19,78.33,21.85,None,In-store,Consumer
+CH20220068,2024-02-16,North,Australia,Store_044,Classic Coconut Bundle,White,Seasonal,5,1.99,9.95,3.26,Buy1Get1,In-store,Consumer
+CH20220069,2024-04-11,North,India,Store_036,Premium Mint Truffle,Milk,Boxes,7,15.16,106.12,14.51,None,In-store,Consumer
+CH20220070,2023-10-22,West,Germany,Store_030,Silky Sea Salt Bite,White,Boxes,9,18.78,169.02,36.77,None,In-store,Consumer
+CH20220071,2024-08-27,West,USA,Store_048,Crunchy Almond Bite,Dark,Gifts,9,15.49,139.41,45.76,Buy1Get1,In-store,Consumer
+CH20220072,2023-11-18,South,USA,Store_006,Crunchy Orange Truffle,Milk,Boxes,4,19.56,78.24,-6.79,Holiday Promo,Online,Consumer
+CH20220073,2022-10-29,North,India,Store_002,Premium Sea Salt Truffle,Milk,Seasonal,2,12.13,24.26,5.38,None,In-store,Retailer
+CH20220074,2024-07-21,East,Australia,Store_027,Silky Raisin Truffle,Dark,Truffles,8,12.07,96.56,36.75,Clearance,In-store,Consumer
+CH20220075,2024-03-29,South,USA,Store_016,Crunchy Almond Truffle,White,Bars,2,3.74,7.48,-0.68,None,Online,Consumer
+CH20220076,2024-05-20,South,USA,Store_015,Crunchy Mint Bite,White,Truffles,1,10.11,10.11,3.26,None,Online,Consumer
+CH20220077,2023-05-26,Central,Germany,Store_008,Classic Coffee Bundle,Milk,Seasonal,9,4.25,38.25,9.5,Holiday Promo,Online,Corporate
+CH20220078,2023-10-12,North,Germany,Store_049,Crunchy Caramel Box,White,Seasonal,7,24.26,169.82,6.97,None,Online,Wholesale
+CH20220079,2024-07-02,West,Australia,Store_011,Silky Orange Box,Milk,Gifts,4,29.72,118.88,12.64,None,Online,Consumer
+CH20220080,2023-07-22,Central,Canada,Store_050,Silky Orange Bundle,White,Boxes,5,27.98,139.9,46.06,None,Online,Corporate
+CH20220081,2024-06-19,South,Australia,Store_005,Premium Orange Bite,Dark,Gifts,6,3.81,22.86,8.03,None,Online,Consumer
+CH20220082,2023-10-17,East,India,Store_035,Classic Strawberry Bar,Dark,Boxes,7,26.95,188.65,17.85,None,Online,Consumer
+CH20220083,2022-11-09,Central,USA,Store_046,Classic Almond Box,Milk,Truffles,6,10.12,60.72,22.77,Loyalty Offer,In-store,Consumer
+CH20220084,2024-08-12,East,India,Store_027,Premium Hazelnut Truffle,Milk,Truffles,10,13.89,138.9,6.47,None,Online,Corporate
+CH20220085,2022-02-10,North,Canada,Store_049,Premium Raisin Truffle,Milk,Bars,6,23.91,143.46,42.29,None,In-store,Consumer
+CH20220086,2023-09-04,North,Germany,Store_049,Silky Caramel Truffle,White,Seasonal,10,16.85,168.5,20.35,Clearance,In-store,Consumer
+CH20220087,2023-03-28,East,USA,Store_032,Premium Almond Bundle,Milk,Truffles,1,4.98,4.98,1.4,Holiday Promo,In-store,Consumer
+CH20220088,2024-03-07,Central,Australia,Store_022,Crunchy Orange Bite,Milk,Boxes,8,21.27,170.16,-10.83,Summer Sale,Online,Consumer
+CH20220089,2022-09-19,East,Canada,Store_040,Classic Caramel Box,Milk,Seasonal,10,3.28,32.8,12.9,None,In-store,Wholesale
+CH20220090,2022-02-25,South,Australia,Store_006,Silky Caramel Bundle,Dark,Truffles,3,28.46,85.38,33.55,Summer Sale,In-store,Consumer
+CH20220091,2022-04-13,Central,Germany,Store_017,Premium Coffee Bite,Dark,Truffles,6,23.49,140.94,25.26,None,Online,Consumer
+CH20220092,2023-11-23,North,Germany,Store_049,Premium Orange Box,Milk,Gifts,2,15.18,30.36,-2.86,None,In-store,Consumer
+CH20220093,2024-08-21,North,Australia,Store_002,Silky Strawberry Bite,Dark,Gifts,4,4.23,16.92,3.8,Buy1Get1,In-store,Retailer
+CH20220094,2022-05-21,Central,Australia,Store_050,Classic Sea Salt Bar,Dark,Boxes,4,11.75,47.0,2.01,Clearance,In-store,Retailer
+CH20220095,2022-02-11,East,USA,Store_040,Premium Sea Salt Box,Dark,Truffles,11,1.15,12.65,4.87,None,Online,Consumer
+CH20220096,2022-08-23,North,USA,Store_037,Silky Almond Bundle,White,Gifts,6,29.79,178.74,-11.28,Holiday Promo,Online,Consumer
+CH20220097,2022-12-10,North,Canada,Store_039,Crunchy Coconut Box,White,Bars,3,19.18,57.54,14.26,None,Online,Consumer
+CH20220098,2023-09-30,North,Canada,Store_007,Classic Caramel Box,Milk,Seasonal,11,27.11,298.21,-23.04,None,Online,Wholesale
+CH20220099,2024-02-08,Central,Australia,Store_026,Premium Hazelnut Bar,Dark,Seasonal,12,14.11,169.32,35.57,None,In-store,Consumer
+CH20220100,2023-05-13,North,Australia,Store_007,Crunchy Raisin Truffle,Milk,Seasonal,2,11.12,22.24,4.27,None,Online,Retailer
+CH20220101,2022-03-26,West,Canada,Store_023,Silky Caramel Bundle,White,Gifts,2,21.19,42.38,7.12,None,Online,Corporate
+CH20220102,2024-11-02,Central,UK,Store_042,Classic Hazelnut Bite,Milk,Truffles,2,5.55,11.1,3.95,Summer Sale,Online,Corporate
+CH20220103,2024-06-06,South,Australia,Store_024,Silky Almond Truffle,White,Boxes,7,18.71,130.97,14.29,Loyalty Offer,Online,Consumer
+CH20220104,2022-12-27,North,Canada,Store_047,Crunchy Almond Box,Milk,Seasonal,9,1.57,14.13,1.25,Summer Sale,Online,Consumer
+CH20220105,2024-09-17,West,Germany,Store_030,Crunchy Strawberry Truffle,White,Gifts,6,18.15,108.9,9.85,Loyalty Offer,Online,Wholesale
+CH20220106,2023-05-18,South,UK,Store_006,Silky Almond Bar,Dark,Truffles,10,14.49,144.9,15.56,None,In-store,Wholesale
+CH20220107,2024-02-16,Central,India,Store_022,Silky Mint Box,Milk,Boxes,8,24.54,196.32,78.5,Loyalty Offer,In-store,Corporate
+CH20220108,2023-03-11,West,UK,Store_023,Premium Strawberry Truffle,Milk,Seasonal,12,28.39,340.68,110.66,None,In-store,Consumer
+CH20220109,2023-07-20,North,India,Store_036,Silky Coffee Truffle,Dark,Bars,4,28.66,114.64,23.28,None,Online,Consumer
+CH20220110,2024-04-12,East,Canada,Store_032,Crunchy Coconut Bundle,Dark,Truffles,11,11.26,123.86,-5.35,Buy1Get1,In-store,Corporate
+CH20220111,2024-10-02,South,India,Store_029,Classic Orange Bite,Milk,Boxes,7,15.99,111.93,36.5,Holiday Promo,In-store,Wholesale
+CH20220112,2023-05-14,Central,Australia,Store_020,Silky Raisin Bite,Milk,Truffles,9,12.58,113.22,-3.74,None,Online,Consumer
+CH20220113,2024-12-23,West,Germany,Store_023,Crunchy Coconut Bar,White,Gifts,6,21.36,128.16,0.83,None,In-store,Consumer
+CH20220114,2024-07-18,Central,UK,Store_018,Premium Sea Salt Bundle,Dark,Bars,12,18.03,216.36,20.8,None,Online,Consumer
+CH20220115,2023-01-30,South,India,Store_021,Crunchy Coconut Bar,White,Boxes,4,15.81,63.24,18.46,None,Online,Wholesale
+CH20220116,2023-03-20,West,Germany,Store_048,Premium Orange Bar,White,Seasonal,9,28.53,256.77,-6.79,Clearance,In-store,Consumer
+CH20220117,2023-08-03,North,USA,Store_007,Premium Mint Bar,Dark,Gifts,3,14.21,42.63,16.63,None,In-store,Consumer
+CH20220118,2023-09-12,North,Australia,Store_001,Silky Strawberry Box,Dark,Gifts,1,7.81,7.81,-0.48,None,In-store,Consumer
+CH20220119,2022-04-22,North,UK,Store_036,Crunchy Mint Bite,Dark,Truffles,2,4.85,9.7,2.14,None,In-store,Wholesale
+CH20220120,2022-01-26,North,UK,Store_037,Silky Orange Bar,Milk,Truffles,6,14.64,87.84,20.54,None,In-store,Consumer
+CH20220121,2023-01-13,South,UK,Store_004,Silky Orange Truffle,Dark,Bars,7,5.73,40.11,1.58,None,In-store,Consumer
+CH20220122,2024-10-04,South,Canada,Store_005,Crunchy Sea Salt Box,White,Bars,3,14.25,42.75,0.14,None,In-store,Corporate
+CH20220123,2022-11-02,North,UK,Store_037,Classic Orange Box,Dark,Bars,9,1.95,17.55,5.26,Holiday Promo,In-store,Wholesale
+CH20220124,2024-05-02,North,Canada,Store_039,Crunchy Caramel Bite,Dark,Seasonal,7,27.69,193.83,-13.46,None,Online,Corporate
+CH20220125,2024-07-11,South,UK,Store_029,Crunchy Hazelnut Bar,Milk,Gifts,10,6.19,61.9,0.29,None,In-store,Consumer
+CH20220126,2022-05-04,East,Australia,Store_040,Classic Mint Bar,Dark,Boxes,5,11.57,57.85,7.59,Buy1Get1,In-store,Consumer
+CH20220127,2022-06-16,West,USA,Store_011,Classic Coconut Bundle,White,Bars,3,21.63,64.89,22.56,None,In-store,Consumer
+CH20220128,2022-01-06,East,Germany,Store_027,Crunchy Mint Box,White,Truffles,5,13.86,69.3,11.53,None,In-store,Consumer
+CH20220129,2022-03-08,South,UK,Store_015,Crunchy Coffee Bar,Milk,Truffles,2,1.39,2.78,0.17,None,In-store,Consumer
+CH20220130,2023-04-24,Central,Australia,Store_017,Crunchy Hazelnut Bar,White,Boxes,7,26.8,187.6,36.92,Buy1Get1,Online,Consumer
+CH20220131,2022-08-24,East,USA,Store_035,Crunchy Almond Bar,Dark,Gifts,3,3.34,10.02,1.69,Holiday Promo,Online,Consumer
+CH20220132,2022-05-27,South,USA,Store_004,Premium Mint Bite,White,Seasonal,5,4.53,22.65,0.95,None,Online,Consumer
+CH20220133,2024-06-18,Central,Germany,Store_008,Crunchy Mint Box,Milk,Truffles,5,11.2,56.0,22.02,Holiday Promo,In-store,Consumer
+CH20220134,2024-10-21,East,Germany,Store_035,Silky Sea Salt Truffle,Dark,Seasonal,1,5.26,5.26,0.12,None,In-store,Consumer
+CH20220135,2024-06-03,West,UK,Store_048,Crunchy Hazelnut Bundle,Milk,Bars,2,5.86,11.72,4.08,None,In-store,Consumer
+CH20220136,2023-04-14,North,Canada,Store_044,Crunchy Hazelnut Bar,Dark,Gifts,10,29.49,294.9,-12.97,None,Online,Wholesale
+CH20220137,2022-03-24,North,USA,Store_049,Silky Orange Bar,White,Truffles,5,24.66,123.3,3.57,None,Online,Retailer
+CH20220138,2023-01-07,West,Germany,Store_038,Crunchy Sea Salt Truffle,Milk,Bars,8,17.06,136.48,25.36,None,Online,Consumer
+CH20220139,2023-12-14,East,UK,Store_027,Premium Coffee Truffle,White,Bars,3,10.25,30.75,3.47,None,In-store,Consumer
+CH20220140,2023-11-07,East,Australia,Store_027,Silky Mint Box,Milk,Truffles,9,18.63,167.67,7.43,Holiday Promo,In-store,Consumer
+CH20220141,2022-03-17,West,India,Store_030,Premium Coffee Bar,Milk,Gifts,2,16.35,32.7,-2.42,None,In-store,Consumer
+CH20220142,2024-04-07,South,India,Store_033,Crunchy Almond Bite,White,Truffles,7,29.71,207.97,12.72,Summer Sale,In-store,Corporate
+CH20220143,2022-04-22,North,Canada,Store_013,Premium Coconut Truffle,White,Truffles,11,23.0,253.0,50.05,None,In-store,Consumer
+CH20220144,2024-06-24,North,India,Store_049,Premium Hazelnut Truffle,Milk,Seasonal,3,27.94,83.82,26.43,Loyalty Offer,In-store,Corporate
+CH20220145,2023-08-13,South,Australia,Store_029,Silky Orange Bundle,Dark,Bars,11,28.2,310.2,-2.91,None,Online,Consumer
+CH20220146,2023-05-06,Central,USA,Store_046,Premium Mint Bundle,White,Bars,9,25.38,228.42,-6.88,Summer Sale,In-store,Consumer
+CH20220147,2024-04-15,South,USA,Store_006,Classic Mint Bundle,Milk,Bars,11,5.6,61.6,18.93,Buy1Get1,In-store,Consumer
+CH20220148,2022-11-12,East,Australia,Store_032,Premium Orange Bundle,White,Gifts,7,26.41,184.87,17.79,Summer Sale,In-store,Consumer
+CH20220149,2024-09-15,East,USA,Store_031,Silky Almond Box,White,Boxes,7,14.31,100.17,5.08,Buy1Get1,In-store,Consumer
+CH20220150,2023-01-26,North,Canada,Store_039,Crunchy Coconut Box,Dark,Bars,5,27.07,135.35,12.44,None,Online,Consumer
+CH20220151,2024-04-29,Central,Canada,Store_022,Premium Almond Bite,Dark,Gifts,12,4.21,50.52,18.69,Holiday Promo,In-store,Consumer
+CH20220152,2023-09-04,West,Canada,Store_038,Crunchy Almond Bite,Milk,Boxes,8,23.99,191.92,40.31,None,Online,Corporate
+CH20220153,2024-09-18,West,UK,Store_023,Silky Coconut Box,White,Truffles,8,5.23,41.84,2.34,None,Online,Consumer
+CH20220154,2023-10-22,North,Australia,Store_013,Premium Sea Salt Box,White,Truffles,4,17.44,69.76,19.62,Clearance,In-store,Wholesale
+CH20220155,2024-04-21,East,UK,Store_003,Crunchy Coconut Bar,Milk,Truffles,7,4.03,28.21,9.12,None,In-store,Corporate
+CH20220156,2022-11-08,East,India,Store_032,Classic Coffee Truffle,White,Seasonal,6,5.18,31.08,0.45,Buy1Get1,Online,Consumer
+CH20220157,2022-07-25,South,India,Store_029,Silky Coffee Bundle,Milk,Bars,12,21.06,252.72,43.31,None,In-store,Consumer
+CH20220158,2022-10-23,East,Australia,Store_027,Classic Strawberry Bundle,Dark,Truffles,5,27.33,136.65,26.2,None,In-store,Retailer
+CH20220159,2023-11-25,East,Australia,Store_040,Silky Hazelnut Box,White,Bars,6,5.28,31.68,6.12,None,Online,Consumer
+CH20220160,2024-12-28,West,UK,Store_025,Crunchy Sea Salt Bar,White,Truffles,9,26.27,236.43,86.55,Holiday Promo,Online,Retailer
+CH20220161,2022-03-15,East,India,Store_040,Premium Sea Salt Bar,White,Gifts,4,21.45,85.8,-2.04,Holiday Promo,Online,Consumer
+CH20220162,2022-07-05,North,India,Store_028,Crunchy Coconut Bundle,White,Bars,8,22.3,178.4,65.51,Clearance,In-store,Consumer
+CH20220163,2022-12-07,West,UK,Store_045,Classic Caramel Truffle,Dark,Gifts,1,29.56,29.56,9.44,None,Online,Wholesale
+CH20220164,2023-08-24,West,UK,Store_023,Silky Sea Salt Bar,Dark,Boxes,9,15.95,143.55,28.08,None,In-store,Consumer
+CH20220165,2024-04-23,North,Australia,Store_037,Classic Raisin Box,Dark,Boxes,2,24.24,48.48,-4.74,None,In-store,Consumer
+CH20220166,2024-02-23,East,Australia,Store_040,Premium Sea Salt Box,Milk,Seasonal,3,27.66,82.98,6.07,None,Online,Consumer
+CH20220167,2023-04-21,West,Australia,Store_030,Premium Almond Bar,Milk,Gifts,11,7.36,80.96,10.22,None,In-store,Consumer
+CH20220168,2022-01-20,West,UK,Store_030,Crunchy Orange Bite,White,Boxes,2,13.03,26.06,9.31,None,In-store,Consumer
+CH20220169,2024-06-23,West,Canada,Store_023,Premium Mint Box,White,Truffles,12,1.18,14.16,3.28,None,Online,Consumer
+CH20220170,2023-05-28,West,UK,Store_030,Premium Hazelnut Bar,Milk,Truffles,2,12.91,25.82,-1.48,Loyalty Offer,In-store,Consumer
+CH20220171,2023-05-01,West,Canada,Store_025,Premium Coconut Box,White,Gifts,12,2.76,33.12,9.11,None,Online,Consumer
+CH20220172,2023-08-28,North,Australia,Store_002,Silky Hazelnut Box,Milk,Bars,10,6.37,63.7,-5.21,None,In-store,Consumer
+CH20220173,2022-04-11,North,Australia,Store_039,Silky Mint Truffle,Milk,Boxes,10,23.45,234.5,29.7,None,In-store,Consumer
+CH20220174,2023-12-23,South,Australia,Store_015,Classic Raisin Bite,White,Gifts,11,17.14,188.54,-4.22,None,Online,Retailer
+CH20220175,2022-10-08,East,India,Store_041,Crunchy Sea Salt Bar,White,Bars,5,11.7,58.5,2.07,Holiday Promo,In-store,Consumer
+CH20220176,2024-06-21,East,Canada,Store_003,Premium Coconut Bite,White,Boxes,2,5.36,10.72,2.77,Buy1Get1,In-store,Consumer
+CH20220177,2023-08-28,South,Australia,Store_021,Silky Caramel Box,Dark,Boxes,3,7.55,22.65,5.34,None,In-store,Corporate
+CH20220178,2024-01-20,South,Canada,Store_034,Premium Almond Bundle,Dark,Gifts,8,6.01,48.08,10.88,None,In-store,Consumer
+CH20220179,2023-08-28,West,UK,Store_048,Classic Mint Bundle,Milk,Bars,3,21.89,65.67,21.53,Summer Sale,In-store,Corporate
+CH20220180,2023-04-08,North,Australia,Store_044,Crunchy Orange Truffle,Milk,Seasonal,6,6.79,40.74,1.9,Clearance,In-store,Consumer
+CH20220181,2022-07-04,Central,India,Store_026,Premium Almond Truffle,White,Bars,8,6.87,54.96,-4.77,None,In-store,Consumer
+CH20220182,2024-01-25,North,Australia,Store_044,Crunchy Orange Truffle,Milk,Seasonal,7,26.87,188.09,58.07,None,In-store,Consumer
+CH20220183,2024-01-31,North,Australia,Store_007,Premium Caramel Bundle,Milk,Bars,10,18.04,180.4,6.14,Holiday Promo,In-store,Consumer
+CH20220184,2023-11-03,East,USA,Store_040,Crunchy Almond Bar,Dark,Truffles,12,13.53,162.36,7.67,Loyalty Offer,Online,Consumer
+CH20220185,2023-09-11,Central,Germany,Store_042,Classic Mint Bundle,Dark,Bars,1,26.16,26.16,3.76,Clearance,Online,Consumer
+CH20220186,2023-09-16,East,India,Store_032,Classic Orange Bundle,Dark,Seasonal,3,1.46,4.38,0.15,None,Online,Consumer
+CH20220187,2024-03-06,West,UK,Store_030,Crunchy Orange Box,White,Seasonal,7,4.87,34.09,10.82,Loyalty Offer,In-store,Consumer
+CH20220188,2022-11-13,East,Australia,Store_027,Classic Mint Bar,Milk,Seasonal,7,8.75,61.25,-5.56,Clearance,In-store,Consumer
+CH20220189,2023-07-27,East,Australia,Store_003,Premium Coconut Bundle,Dark,Truffles,8,8.8,70.4,12.47,Buy1Get1,Online,Consumer
+CH20220190,2023-04-29,South,India,Store_024,Crunchy Mint Bar,Milk,Seasonal,11,1.12,12.32,-0.39,Clearance,Online,Consumer
+CH20220191,2024-01-05,South,Germany,Store_004,Premium Orange Bar,Dark,Bars,8,18.34,146.72,34.12,None,Online,Consumer
+CH20220192,2022-07-07,East,USA,Store_043,Crunchy Sea Salt Bundle,White,Seasonal,1,11.99,11.99,1.91,None,In-store,Corporate
+CH20220193,2022-04-14,Central,USA,Store_022,Classic Coffee Truffle,White,Boxes,2,3.22,6.44,1.3,None,In-store,Consumer
+CH20220194,2023-03-01,West,USA,Store_038,Premium Caramel Bundle,Milk,Boxes,10,11.19,111.9,29.04,None,In-store,Consumer
+CH20220195,2022-01-06,Central,USA,Store_018,Classic Coffee Bite,White,Gifts,3,20.18,60.54,22.3,Buy1Get1,In-store,Consumer
+CH20220196,2022-08-14,East,India,Store_043,Classic Coffee Bite,Dark,Gifts,4,8.46,33.84,6.68,None,In-store,Consumer
+CH20220197,2023-10-26,North,USA,Store_002,Premium Almond Truffle,Dark,Boxes,12,10.56,126.72,36.17,None,In-store,Corporate
+CH20220198,2024-05-12,South,India,Store_034,Crunchy Coconut Bar,Dark,Truffles,8,15.27,122.16,29.83,None,In-store,Wholesale
+CH20220199,2024-01-12,South,Canada,Store_033,Classic Mint Truffle,Milk,Seasonal,4,24.14,96.56,23.88,None,In-store,Consumer
+CH20220200,2022-03-30,North,Australia,Store_047,Silky Coffee Bite,Milk,Truffles,11,3.47,38.17,13.69,None,Online,Consumer
+CH20220201,2022-03-05,South,Germany,Store_004,Silky Hazelnut Truffle,Milk,Bars,8,6.21,49.68,8.49,Clearance,Online,Wholesale
+CH20220202,2024-06-27,South,India,Store_005,Premium Coffee Truffle,White,Boxes,2,20.04,40.08,9.87,Summer Sale,In-store,Consumer
+CH20220203,2022-09-16,Central,Canada,Store_018,Crunchy Sea Salt Truffle,White,Seasonal,12,7.26,87.12,34.31,Loyalty Offer,In-store,Corporate
+CH20220204,2023-10-28,West,Canada,Store_025,Silky Strawberry Bar,Milk,Truffles,9,27.82,250.38,-2.43,Holiday Promo,Online,Consumer
+CH20220205,2024-05-31,North,Australia,Store_007,Classic Mint Bundle,White,Seasonal,12,21.16,253.92,12.36,Clearance,Online,Retailer
+CH20220206,2023-03-17,North,Germany,Store_028,Premium Caramel Bite,Milk,Gifts,8,14.65,117.2,38.8,Summer Sale,In-store,Wholesale
+CH20220207,2024-03-27,East,Australia,Store_027,Classic Orange Bundle,Milk,Truffles,6,1.88,11.28,2.23,None,In-store,Consumer
+CH20220208,2023-06-07,South,USA,Store_024,Crunchy Mint Bar,Milk,Bars,2,21.13,42.26,2.96,Buy1Get1,In-store,Consumer
+CH20220209,2022-06-24,South,Germany,Store_006,Classic Orange Bundle,White,Gifts,3,16.55,49.65,14.66,None,Online,Wholesale
+CH20220210,2022-05-03,West,Canada,Store_038,Silky Coconut Bite,Milk,Bars,7,18.78,131.46,2.17,None,Online,Consumer
+CH20220211,2023-12-26,East,Germany,Store_043,Crunchy Coffee Bundle,Dark,Gifts,10,26.34,263.4,43.32,Loyalty Offer,Online,Retailer
+CH20220212,2023-10-02,West,India,Store_023,Silky Raisin Truffle,White,Boxes,3,11.04,33.12,9.39,None,In-store,Consumer
+CH20220213,2024-09-14,South,India,Store_015,Premium Strawberry Bundle,White,Gifts,2,26.31,52.62,20.63,Summer Sale,In-store,Consumer
+CH20220214,2023-07-25,North,USA,Store_037,Silky Caramel Bundle,White,Seasonal,10,22.34,223.4,4.33,None,In-store,Consumer
+CH20220215,2022-02-23,North,Australia,Store_039,Crunchy Mint Truffle,Milk,Bars,3,9.45,28.35,0.48,None,In-store,Retailer
+CH20220216,2023-07-14,West,UK,Store_045,Premium Strawberry Box,Milk,Bars,3,13.29,39.87,3.67,Buy1Get1,In-store,Retailer
+CH20220217,2022-10-21,North,Australia,Store_037,Silky Hazelnut Truffle,Dark,Boxes,12,23.76,285.12,-15.77,None,Online,Retailer
+CH20220218,2022-03-04,South,Australia,Store_006,Silky Strawberry Bar,Dark,Truffles,7,14.45,101.15,20.91,None,Online,Consumer
+CH20220219,2024-07-18,Central,USA,Store_022,Premium Coconut Bundle,Milk,Gifts,10,28.33,283.3,63.69,Holiday Promo,In-store,Consumer
+CH20220220,2022-06-23,South,USA,Store_004,Classic Coconut Bar,White,Bars,11,5.95,65.45,0.67,None,Online,Consumer
+CH20220221,2022-06-17,Central,Germany,Store_018,Crunchy Almond Bundle,Milk,Truffles,10,2.49,24.9,9.58,Clearance,Online,Retailer
+CH20220222,2024-06-24,East,UK,Store_027,Premium Caramel Bar,White,Bars,6,5.88,35.28,3.46,Summer Sale,Online,Consumer
+CH20220223,2024-05-30,Central,UK,Store_008,Crunchy Orange Bite,White,Seasonal,8,24.62,196.96,2.41,None,In-store,Consumer
+CH20220224,2024-12-15,East,UK,Store_043,Classic Sea Salt Box,Dark,Truffles,10,17.74,177.4,-9.63,Clearance,In-store,Consumer
+CH20220225,2022-04-23,North,USA,Store_001,Premium Mint Truffle,Dark,Boxes,5,26.75,133.75,50.53,Clearance,Online,Corporate
+CH20220226,2023-08-16,South,India,Store_021,Classic Hazelnut Box,Milk,Truffles,3,16.89,50.67,-2.86,None,In-store,Consumer
+CH20220227,2022-09-22,West,Canada,Store_025,Crunchy Coffee Bar,Dark,Seasonal,9,21.92,197.28,29.19,None,In-store,Corporate
+CH20220228,2023-12-27,South,Germany,Store_005,Crunchy Strawberry Bundle,Dark,Truffles,1,3.02,3.02,0.98,None,In-store,Consumer
+CH20220229,2024-07-30,South,UK,Store_005,Silky Raisin Truffle,Milk,Seasonal,7,24.88,174.16,12.87,Buy1Get1,In-store,Consumer
+CH20220230,2024-05-05,North,India,Store_019,Silky Hazelnut Bite,Dark,Gifts,3,26.46,79.38,23.71,Buy1Get1,Online,Wholesale
+CH20220231,2024-07-31,West,UK,Store_045,Classic Orange Truffle,Milk,Bars,4,21.48,85.92,27.37,Buy1Get1,Online,Consumer
+CH20220232,2024-06-11,West,Germany,Store_038,Silky Coffee Bundle,Dark,Truffles,5,22.78,113.9,-2.36,Clearance,Online,Consumer
+CH20220233,2023-11-27,South,UK,Store_015,Crunchy Raisin Bundle,Dark,Bars,9,24.91,224.19,-7.97,None,Online,Consumer
+CH20220234,2022-08-22,South,Canada,Store_034,Classic Raisin Bundle,Milk,Gifts,12,24.68,296.16,93.61,None,In-store,Consumer
+CH20220235,2022-10-30,South,India,Store_016,Classic Strawberry Truffle,Milk,Boxes,3,18.81,56.43,22.04,Holiday Promo,In-store,Consumer
+CH20220236,2022-11-10,North,Australia,Store_049,Classic Almond Bundle,Dark,Truffles,8,16.57,132.56,38.43,None,Online,Consumer
+CH20220237,2024-07-08,North,Canada,Store_044,Crunchy Sea Salt Bundle,White,Seasonal,6,28.92,173.52,12.31,Holiday Promo,Online,Consumer
+CH20220238,2023-10-10,Central,Germany,Store_010,Classic Almond Truffle,Milk,Truffles,11,28.17,309.87,75.59,None,In-store,Corporate
+CH20220239,2023-09-13,Central,Canada,Store_018,Classic Sea Salt Bundle,Milk,Seasonal,2,2.77,5.54,1.06,None,Online,Consumer
+CH20220240,2023-09-28,West,Germany,Store_030,Classic Caramel Bundle,Dark,Gifts,5,26.25,131.25,50.76,Loyalty Offer,Online,Consumer
+CH20220241,2022-06-07,Central,India,Store_042,Crunchy Caramel Truffle,White,Seasonal,7,22.94,160.58,-14.08,None,In-store,Consumer
+CH20220242,2024-08-05,West,Canada,Store_038,Crunchy Strawberry Bundle,Dark,Truffles,10,23.3,233.0,56.3,None,In-store,Retailer
+CH20220243,2023-01-21,South,Canada,Store_021,Silky Orange Box,White,Boxes,1,13.24,13.24,1.66,None,Online,Corporate
+CH20220244,2024-07-11,North,UK,Store_007,Crunchy Coffee Truffle,Dark,Seasonal,11,7.25,79.75,-4.69,Buy1Get1,Online,Consumer
+CH20220245,2022-12-20,East,USA,Store_003,Crunchy Coffee Box,Milk,Truffles,9,28.57,257.13,-6.29,None,Online,Consumer
+CH20220246,2024-12-06,East,USA,Store_040,Premium Coconut Bite,Milk,Gifts,7,19.44,136.08,13.44,None,Online,Consumer
+CH20220247,2024-04-17,Central,UK,Store_050,Crunchy Orange Bite,White,Bars,11,26.91,296.01,4.43,None,In-store,Corporate
+CH20220248,2023-11-17,South,UK,Store_005,Classic Orange Bundle,White,Truffles,5,11.56,57.8,19.2,None,Online,Consumer
+CH20220249,2023-06-01,North,Australia,Store_047,Crunchy Hazelnut Bundle,Dark,Gifts,2,26.16,52.32,15.08,Summer Sale,Online,Corporate
+CH20220250,2022-10-17,West,UK,Store_023,Crunchy Almond Truffle,White,Truffles,3,19.09,57.27,-1.97,None,Online,Consumer
+CH20220251,2022-06-23,Central,Canada,Store_020,Premium Raisin Box,White,Gifts,3,24.06,72.18,10.16,None,In-store,Corporate
+CH20220252,2024-12-14,South,Australia,Store_006,Crunchy Orange Box,Milk,Seasonal,6,13.36,80.16,0.02,None,In-store,Consumer
+CH20220253,2022-02-07,South,UK,Store_024,Classic Raisin Box,Dark,Gifts,8,8.65,69.2,20.68,None,In-store,Consumer
+CH20220254,2023-01-29,South,USA,Store_015,Classic Strawberry Bundle,Dark,Gifts,2,2.92,5.84,0.56,None,Online,Consumer
+CH20220255,2024-11-05,Central,Canada,Store_050,Crunchy Strawberry Bundle,White,Bars,11,21.09,231.99,76.57,Summer Sale,In-store,Consumer
+CH20220256,2023-11-21,Central,Canada,Store_050,Classic Coffee Bite,White,Truffles,3,3.86,11.58,0.24,Loyalty Offer,In-store,Consumer
+CH20220257,2022-11-29,North,Australia,Store_012,Crunchy Raisin Truffle,White,Boxes,12,18.85,226.2,56.83,Holiday Promo,In-store,Consumer
+CH20220258,2024-06-15,East,Germany,Store_003,Premium Coconut Bite,White,Boxes,8,15.92,127.36,-7.14,None,In-store,Consumer
+CH20220259,2023-08-07,North,Australia,Store_049,Silky Sea Salt Bundle,Dark,Seasonal,4,12.39,49.56,-1.67,Holiday Promo,Online,Wholesale
+CH20220260,2023-09-26,East,USA,Store_031,Premium Coconut Bundle,White,Seasonal,8,6.64,53.12,-0.86,None,Online,Corporate
+CH20220261,2024-08-03,Central,UK,Store_050,Crunchy Raisin Bundle,Milk,Seasonal,9,1.72,15.48,5.7,None,In-store,Corporate
+CH20220262,2024-05-07,West,USA,Store_011,Crunchy Hazelnut Bundle,Dark,Gifts,1,26.23,26.23,6.74,Summer Sale,In-store,Wholesale
+CH20220263,2024-09-11,South,Canada,Store_024,Classic Mint Box,White,Seasonal,2,3.14,6.28,2.18,None,Online,Consumer
+CH20220264,2023-08-07,South,USA,Store_006,Premium Almond Bundle,Milk,Seasonal,3,19.59,58.77,9.59,Buy1Get1,In-store,Consumer
+CH20220265,2024-06-14,South,USA,Store_006,Silky Almond Bar,Milk,Bars,7,8.02,56.14,-1.14,Clearance,In-store,Retailer
+CH20220266,2022-04-20,Central,Canada,Store_026,Premium Raisin Bar,Dark,Truffles,2,10.64,21.28,-0.19,Summer Sale,Online,Consumer
+CH20220267,2024-02-07,South,India,Store_015,Premium Coffee Box,Dark,Gifts,3,17.02,51.06,13.26,None,Online,Retailer
+CH20220268,2022-10-09,East,UK,Store_003,Silky Orange Bar,White,Boxes,12,19.79,237.48,-0.05,Buy1Get1,In-store,Consumer
+CH20220269,2024-08-18,South,Canada,Store_029,Classic Hazelnut Box,Dark,Bars,5,8.32,41.6,5.46,Clearance,Online,Corporate
+CH20220270,2023-03-18,Central,Canada,Store_010,Crunchy Strawberry Box,White,Seasonal,7,13.22,92.54,6.75,None,Online,Consumer
+CH20220271,2022-08-16,Central,UK,Store_050,Premium Sea Salt Bar,Milk,Bars,1,26.12,26.12,4.95,None,Online,Consumer
+CH20220272,2023-05-04,East,Australia,Store_027,Crunchy Caramel Bundle,Milk,Bars,2,26.3,52.6,18.43,None,In-store,Consumer
+CH20220273,2024-10-20,North,Canada,Store_039,Classic Hazelnut Bundle,White,Seasonal,10,27.44,274.4,1.46,Holiday Promo,Online,Corporate
+CH20220274,2023-05-11,Central,USA,Store_046,Premium Orange Bundle,Milk,Bars,10,4.64,46.4,11.97,Clearance,In-store,Consumer
+CH20220275,2023-12-24,South,Canada,Store_016,Silky Caramel Box,Dark,Bars,9,29.16,262.44,-2.5,Clearance,In-store,Consumer
+CH20220276,2024-01-09,South,Canada,Store_005,Silky Strawberry Bundle,White,Seasonal,9,26.23,236.07,28.95,None,In-store,Consumer
+CH20220277,2022-02-11,West,Germany,Store_025,Classic Sea Salt Box,White,Truffles,6,5.57,33.42,3.19,Loyalty Offer,In-store,Corporate
+CH20220278,2023-06-04,West,India,Store_048,Premium Coconut Box,Dark,Gifts,4,10.3,41.2,11.81,None,Online,Consumer
+CH20220279,2022-08-01,Central,Canada,Store_050,Crunchy Strawberry Bite,Milk,Boxes,1,7.69,7.69,-0.49,None,In-store,Consumer
+CH20220280,2023-12-23,East,UK,Store_035,Crunchy Sea Salt Bundle,Dark,Truffles,12,25.0,300.0,34.63,None,Online,Corporate
+CH20220281,2024-09-07,East,USA,Store_041,Classic Coffee Bundle,Dark,Truffles,1,5.68,5.68,-0.09,None,Online,Corporate
+CH20220282,2023-08-24,North,India,Store_013,Premium Hazelnut Box,Dark,Gifts,5,14.66,73.3,23.61,Summer Sale,In-store,Wholesale
+CH20220283,2024-11-21,Central,Canada,Store_026,Silky Orange Box,Milk,Bars,11,6.81,74.91,-3.3,None,In-store,Consumer
+CH20220284,2023-01-27,North,UK,Store_019,Crunchy Raisin Bundle,Dark,Gifts,5,28.15,140.75,-11.31,None,In-store,Retailer
+CH20220285,2022-09-12,South,Germany,Store_024,Silky Hazelnut Truffle,White,Truffles,7,10.03,70.21,10.79,None,In-store,Retailer
+CH20220286,2023-11-26,North,Germany,Store_012,Crunchy Mint Truffle,Milk,Gifts,9,28.98,260.82,-25.44,Loyalty Offer,Online,Wholesale
+CH20220287,2023-07-01,South,Australia,Store_006,Silky Caramel Bite,Dark,Truffles,10,14.08,140.8,22.22,None,Online,Consumer
+CH20220288,2023-01-05,East,UK,Store_035,Premium Coffee Truffle,Dark,Bars,6,1.68,10.08,0.54,Buy1Get1,In-store,Corporate
+CH20220289,2023-08-29,Central,Germany,Store_020,Crunchy Hazelnut Bundle,White,Truffles,3,29.12,87.36,-4.63,Buy1Get1,In-store,Wholesale
+CH20220290,2024-06-28,West,Germany,Store_023,Classic Sea Salt Bar,White,Gifts,10,5.97,59.7,14.7,Summer Sale,Online,Corporate
+CH20220291,2024-06-09,Central,Australia,Store_018,Classic Sea Salt Bundle,Dark,Truffles,6,15.32,91.92,19.2,Clearance,In-store,Consumer
+CH20220292,2024-11-16,West,Australia,Store_048,Classic Coconut Bar,Dark,Boxes,10,27.98,279.8,68.48,Buy1Get1,In-store,Corporate
+CH20220293,2024-06-16,East,USA,Store_003,Classic Almond Truffle,Dark,Gifts,6,12.3,73.8,16.65,None,Online,Retailer
+CH20220294,2024-02-24,North,India,Store_037,Crunchy Hazelnut Bundle,Dark,Truffles,6,2.21,13.26,5.15,None,Online,Corporate
+CH20220295,2024-02-01,South,India,Store_029,Silky Raisin Box,Dark,Seasonal,6,17.36,104.16,28.04,Clearance,In-store,Consumer
+CH20220296,2024-03-26,South,Australia,Store_021,Premium Orange Box,Dark,Bars,1,20.29,20.29,6.17,Summer Sale,Online,Consumer
+CH20220297,2023-01-17,East,Canada,Store_032,Premium Raisin Bundle,White,Bars,5,24.68,123.4,-4.92,None,In-store,Consumer
+CH20220298,2023-06-18,Central,Germany,Store_046,Premium Hazelnut Bundle,White,Gifts,12,11.5,138.0,13.54,Buy1Get1,In-store,Consumer
+CH20220299,2024-10-02,North,India,Store_013,Classic Coffee Bundle,Dark,Truffles,3,7.74,23.22,2.01,None,In-store,Consumer
+CH20220300,2024-06-30,South,Australia,Store_006,Premium Coffee Box,White,Gifts,12,20.31,243.72,51.12,None,In-store,Wholesale
+CH20220301,2022-05-13,North,Canada,Store_036,Premium Orange Bundle,Milk,Boxes,12,15.96,191.52,26.73,None,In-store,Consumer
+CH20220302,2022-12-23,South,Canada,Store_024,Premium Caramel Truffle,Dark,Boxes,3,12.45,37.35,7.1,None,Online,Corporate
+CH20220303,2023-04-30,East,India,Store_032,Premium Coconut Truffle,White,Seasonal,6,24.54,147.24,38.14,Loyalty Offer,In-store,Consumer
+CH20220304,2024-08-15,North,USA,Store_036,Crunchy Caramel Box,Dark,Bars,5,1.02,5.1,1.14,Clearance,In-store,Retailer
+CH20220305,2024-03-26,Central,Australia,Store_046,Silky Orange Truffle,White,Truffles,7,2.56,17.92,6.58,None,In-store,Consumer
+CH20220306,2022-06-01,North,UK,Store_009,Crunchy Sea Salt Bundle,Dark,Truffles,8,8.3,66.4,2.82,None,Online,Consumer
+CH20220307,2024-11-25,West,USA,Store_023,Crunchy Raisin Bundle,White,Seasonal,3,9.89,29.67,6.09,Buy1Get1,In-store,Consumer
+CH20220308,2022-09-22,North,Canada,Store_028,Classic Sea Salt Bundle,Dark,Seasonal,3,4.36,13.08,-0.12,Buy1Get1,In-store,Consumer
+CH20220309,2023-09-15,West,USA,Store_011,Premium Coffee Truffle,White,Boxes,6,21.5,129.0,-6.01,Holiday Promo,In-store,Retailer
+CH20220310,2024-11-28,North,India,Store_019,Premium Sea Salt Bundle,Dark,Seasonal,5,14.92,74.6,22.6,Holiday Promo,In-store,Consumer
+CH20220311,2022-09-14,East,UK,Store_041,Crunchy Caramel Truffle,White,Bars,9,28.58,257.22,51.65,Summer Sale,Online,Consumer
+CH20220312,2022-12-12,West,Canada,Store_038,Classic Strawberry Bundle,Dark,Seasonal,12,6.99,83.88,17.24,None,Online,Retailer
+CH20220313,2023-11-23,North,India,Store_037,Classic Caramel Truffle,Dark,Bars,11,11.12,122.32,2.26,Summer Sale,In-store,Wholesale
+CH20220314,2023-06-27,Central,USA,Store_042,Crunchy Raisin Box,White,Truffles,10,13.17,131.7,30.79,None,Online,Consumer
+CH20220315,2022-03-04,East,Australia,Store_032,Silky Strawberry Bundle,Milk,Gifts,8,17.93,143.44,-2.29,Buy1Get1,Online,Consumer
+CH20220316,2023-05-17,North,Germany,Store_044,Premium Mint Box,Milk,Bars,12,3.59,43.08,-3.8,Holiday Promo,Online,Consumer
+CH20220317,2022-05-03,West,Germany,Store_011,Silky Caramel Box,Milk,Truffles,4,7.57,30.28,2.89,Holiday Promo,In-store,Retailer
+CH20220318,2023-11-28,North,USA,Store_039,Premium Coffee Bar,White,Gifts,12,4.78,57.36,14.2,None,In-store,Corporate
+CH20220319,2023-12-09,Central,USA,Store_026,Crunchy Coconut Bundle,Milk,Seasonal,9,21.02,189.18,74.84,None,In-store,Corporate
+CH20220320,2022-08-06,South,USA,Store_021,Silky Almond Bundle,Dark,Gifts,8,17.69,141.52,5.25,None,In-store,Wholesale
+CH20220321,2023-05-23,Central,India,Store_010,Classic Sea Salt Truffle,Milk,Truffles,10,6.4,64.0,3.95,None,In-store,Consumer
+CH20220322,2024-05-06,South,USA,Store_016,Premium Coffee Bite,White,Gifts,4,15.96,63.84,-4.23,Summer Sale,In-store,Consumer
+CH20220323,2022-11-23,East,Canada,Store_032,Silky Almond Bundle,Milk,Gifts,8,26.5,212.0,47.79,None,In-store,Consumer
+CH20220324,2022-02-17,South,Germany,Store_006,Silky Mint Bundle,Milk,Boxes,4,20.35,81.4,32.32,Buy1Get1,In-store,Corporate
+CH20220325,2023-12-24,South,India,Store_004,Premium Orange Truffle,Milk,Seasonal,11,14.38,158.18,-11.06,Holiday Promo,Online,Consumer
+CH20220326,2024-08-21,North,Canada,Store_019,Classic Hazelnut Truffle,Dark,Truffles,3,20.95,62.85,0.03,None,In-store,Consumer
+CH20220327,2023-06-26,North,UK,Store_047,Crunchy Raisin Bar,Milk,Gifts,1,22.88,22.88,1.69,Buy1Get1,Online,Retailer
+CH20220328,2024-03-31,South,Canada,Store_004,Silky Coconut Bite,Dark,Gifts,9,7.65,68.85,6.86,None,Online,Retailer
+CH20220329,2023-08-15,South,Germany,Store_005,Silky Mint Bundle,Milk,Seasonal,5,16.57,82.85,26.6,None,Online,Consumer
+CH20220330,2022-09-01,North,India,Store_009,Silky Hazelnut Bar,Milk,Gifts,9,22.85,205.65,-7.43,Summer Sale,Online,Corporate
+CH20220331,2024-01-19,North,USA,Store_049,Premium Hazelnut Bar,White,Seasonal,7,1.86,13.02,0.67,None,In-store,Consumer
+CH20220332,2024-10-21,East,India,Store_003,Classic Caramel Bundle,Dark,Gifts,8,28.16,225.28,39.85,None,In-store,Consumer
+CH20220333,2024-11-29,West,USA,Store_030,Crunchy Caramel Bar,White,Boxes,6,18.34,110.04,17.37,Clearance,In-store,Retailer
+CH20220334,2023-10-15,West,Germany,Store_011,Crunchy Caramel Truffle,White,Gifts,10,25.66,256.6,1.09,Loyalty Offer,In-store,Wholesale
+CH20220335,2023-11-20,South,Canada,Store_033,Silky Strawberry Box,Milk,Seasonal,5,11.91,59.55,20.19,Clearance,Online,Corporate
+CH20220336,2024-08-30,North,UK,Store_002,Premium Coffee Bundle,White,Bars,7,9.7,67.9,-4.04,None,In-store,Corporate
+CH20220337,2023-09-23,North,Australia,Store_047,Crunchy Sea Salt Box,Dark,Seasonal,8,10.91,87.28,33.85,Holiday Promo,Online,Consumer
+CH20220338,2023-06-28,Central,Canada,Store_042,Silky Raisin Truffle,Dark,Bars,10,25.97,259.7,93.85,None,Online,Corporate
+CH20220339,2024-09-10,West,Canada,Store_011,Crunchy Sea Salt Box,White,Seasonal,7,5.91,41.37,6.26,None,In-store,Consumer
+CH20220340,2022-10-30,North,USA,Store_044,Classic Caramel Bite,White,Bars,4,2.79,11.16,-0.97,None,Online,Consumer
+CH20220341,2022-02-08,South,UK,Store_029,Silky Caramel Truffle,Dark,Truffles,12,29.0,348.0,40.45,None,In-store,Consumer
+CH20220342,2023-02-22,East,Canada,Store_027,Crunchy Raisin Bite,White,Truffles,12,3.89,46.68,10.29,None,Online,Corporate
+CH20220343,2022-05-08,Central,USA,Store_046,Silky Coffee Truffle,Dark,Seasonal,6,5.24,31.44,-2.18,Summer Sale,In-store,Consumer
+CH20220344,2024-09-06,South,Germany,Store_034,Premium Coffee Bar,Dark,Truffles,9,29.85,268.65,-19.1,Buy1Get1,Online,Consumer
+CH20220345,2023-12-03,East,UK,Store_035,Crunchy Orange Bite,White,Gifts,10,4.95,49.5,-1.95,None,In-store,Corporate
+CH20220346,2024-09-18,North,USA,Store_013,Premium Orange Box,White,Gifts,4,2.62,10.48,1.62,Loyalty Offer,Online,Consumer
+CH20220347,2023-09-02,Central,UK,Store_050,Crunchy Coffee Bar,Dark,Truffles,6,9.74,58.44,12.39,None,In-store,Consumer
+CH20220348,2024-09-09,West,Canada,Store_023,Crunchy Coffee Bundle,Milk,Gifts,2,26.69,53.38,6.67,None,In-store,Consumer
+CH20220349,2024-02-17,Central,UK,Store_026,Crunchy Raisin Truffle,Dark,Gifts,1,24.96,24.96,6.66,Summer Sale,In-store,Consumer
+CH20220350,2023-08-13,Central,India,Store_046,Premium Strawberry Bite,Milk,Gifts,12,14.86,178.32,-16.12,None,Online,Consumer
+CH20220351,2024-09-08,North,USA,Store_014,Silky Strawberry Truffle,Milk,Seasonal,12,16.43,197.16,1.5,None,In-store,Retailer
+CH20220352,2023-07-11,North,India,Store_009,Crunchy Caramel Truffle,White,Seasonal,4,24.2,96.8,36.76,None,In-store,Consumer
+CH20220353,2023-05-12,South,Australia,Store_004,Silky Strawberry Bar,Dark,Boxes,1,14.07,14.07,4.53,None,In-store,Consumer
+CH20220354,2022-07-25,East,UK,Store_027,Crunchy Coffee Bite,Milk,Bars,11,10.28,113.08,30.38,None,In-store,Consumer
+CH20220355,2022-10-09,North,Canada,Store_001,Classic Coconut Bar,Milk,Truffles,8,14.22,113.76,33.28,Clearance,Online,Corporate
+CH20220356,2023-02-13,North,UK,Store_049,Premium Coffee Truffle,Milk,Bars,2,10.01,20.02,4.89,None,In-store,Wholesale
+CH20220357,2023-04-21,East,Australia,Store_035,Crunchy Strawberry Bar,Dark,Boxes,7,1.92,13.44,4.72,None,Online,Corporate
+CH20220358,2022-12-27,East,Germany,Store_003,Silky Mint Box,Dark,Gifts,1,26.94,26.94,5.88,Holiday Promo,In-store,Consumer
+CH20220359,2022-01-19,Central,Canada,Store_020,Crunchy Hazelnut Bundle,Dark,Gifts,5,5.18,25.9,6.96,None,Online,Consumer
+CH20220360,2024-07-19,Central,Canada,Store_042,Silky Coffee Bundle,Milk,Boxes,9,3.28,29.52,7.62,None,In-store,Consumer
+CH20220361,2024-08-16,Central,USA,Store_018,Classic Mint Bite,Milk,Boxes,12,28.73,344.76,92.66,None,In-store,Consumer
+CH20220362,2024-07-28,Central,UK,Store_042,Crunchy Coffee Bite,Dark,Bars,12,23.42,281.04,64.83,None,In-store,Consumer
+CH20220363,2023-11-22,North,Canada,Store_019,Crunchy Orange Truffle,Dark,Boxes,10,20.08,200.8,56.66,None,In-store,Consumer
+CH20220364,2024-04-10,North,Canada,Store_028,Premium Coffee Bite,Dark,Truffles,11,29.06,319.66,15.25,Summer Sale,Online,Consumer
+CH20220365,2022-07-15,North,USA,Store_012,Silky Orange Truffle,Milk,Boxes,1,6.81,6.81,-0.27,Holiday Promo,Online,Consumer
+CH20220366,2023-06-19,West,USA,Store_025,Silky Sea Salt Bundle,Milk,Gifts,5,16.28,81.4,-6.43,Loyalty Offer,Online,Consumer
+CH20220367,2022-01-24,Central,Australia,Store_017,Premium Coconut Truffle,White,Boxes,1,29.42,29.42,5.91,Holiday Promo,Online,Wholesale
+CH20220368,2022-08-31,West,UK,Store_030,Classic Coconut Bar,Milk,Seasonal,12,19.97,239.64,-8.62,None,Online,Consumer
+CH20220369,2023-09-29,West,India,Store_045,Crunchy Sea Salt Bite,Milk,Gifts,10,11.67,116.7,13.54,None,Online,Retailer
+CH20220370,2023-03-29,South,USA,Store_015,Silky Orange Truffle,Dark,Truffles,12,7.83,93.96,-3.69,None,Online,Consumer
+CH20220371,2024-02-05,East,Australia,Store_027,Silky Coconut Bar,Milk,Seasonal,11,9.15,100.65,31.0,Clearance,Online,Retailer
+CH20220372,2023-03-24,North,USA,Store_049,Crunchy Orange Bundle,White,Bars,9,8.17,73.53,20.41,None,Online,Corporate
+CH20220373,2024-07-03,South,Australia,Store_034,Premium Coconut Truffle,Dark,Seasonal,2,23.47,46.94,10.71,None,In-store,Retailer
+CH20220374,2022-05-07,North,Canada,Store_036,Premium Hazelnut Box,White,Seasonal,3,28.17,84.51,-6.63,None,In-store,Corporate
+CH20220375,2022-12-03,South,Canada,Store_021,Silky Sea Salt Bite,Dark,Boxes,12,24.68,296.16,2.0,None,Online,Corporate
+CH20220376,2024-09-28,South,Canada,Store_006,Silky Sea Salt Bundle,Dark,Truffles,3,16.63,49.89,9.74,None,In-store,Consumer
+CH20220377,2024-11-17,East,Germany,Store_027,Silky Coconut Bundle,Dark,Seasonal,8,20.92,167.36,56.34,Holiday Promo,Online,Consumer
+CH20220378,2023-09-24,North,India,Store_047,Silky Hazelnut Box,Milk,Bars,12,14.28,171.36,-16.34,None,Online,Retailer
+CH20220379,2023-03-23,West,India,Store_038,Classic Sea Salt Box,Milk,Gifts,12,3.7,44.4,4.47,Summer Sale,In-store,Consumer
+CH20220380,2022-05-11,East,India,Store_035,Classic Almond Truffle,Milk,Bars,5,22.21,111.05,23.1,None,In-store,Corporate
+CH20220381,2024-04-17,North,USA,Store_012,Crunchy Raisin Box,White,Truffles,6,16.98,101.88,-9.92,Summer Sale,In-store,Corporate
+CH20220382,2024-02-23,South,Germany,Store_029,Premium Raisin Box,Dark,Seasonal,3,6.71,20.13,7.63,None,In-store,Consumer
+CH20220383,2023-12-14,Central,USA,Store_008,Silky Strawberry Truffle,Milk,Seasonal,3,9.72,29.16,9.87,Loyalty Offer,In-store,Consumer
+CH20220384,2023-04-02,North,India,Store_001,Premium Mint Box,Milk,Seasonal,7,21.88,153.16,52.55,Holiday Promo,In-store,Consumer
+CH20220385,2024-12-25,West,USA,Store_025,Premium Sea Salt Bite,Milk,Gifts,3,21.11,63.33,-6.23,Holiday Promo,In-store,Corporate
+CH20220386,2023-07-19,North,Australia,Store_013,Crunchy Raisin Bar,Dark,Bars,11,3.52,38.72,7.52,None,Online,Consumer
+CH20220387,2024-05-08,East,India,Store_040,Premium Sea Salt Box,Dark,Bars,2,17.74,35.48,6.41,Holiday Promo,Online,Corporate
+CH20220388,2022-03-10,South,Canada,Store_029,Crunchy Orange Truffle,White,Bars,4,24.31,97.24,3.39,Summer Sale,In-store,Consumer
+CH20220389,2022-04-01,Central,Germany,Store_026,Premium Caramel Bundle,White,Boxes,1,2.51,2.51,0.17,Summer Sale,Online,Corporate
+CH20220390,2022-10-14,South,UK,Store_033,Premium Caramel Bundle,White,Seasonal,6,15.9,95.4,11.46,None,In-store,Consumer
+CH20220391,2023-10-19,South,UK,Store_016,Classic Strawberry Box,White,Seasonal,4,3.39,13.56,0.14,Holiday Promo,Online,Retailer
+CH20220392,2024-04-26,Central,UK,Store_020,Classic Almond Bar,White,Seasonal,12,28.05,336.6,74.48,None,Online,Corporate
+CH20220393,2022-12-25,East,Australia,Store_041,Silky Caramel Bundle,White,Truffles,1,4.26,4.26,0.45,Summer Sale,In-store,Consumer
+CH20220394,2023-12-07,Central,Australia,Store_042,Premium Raisin Truffle,White,Gifts,12,17.96,215.52,-1.67,None,In-store,Consumer
+CH20220395,2024-05-02,East,USA,Store_027,Premium Mint Box,Milk,Boxes,9,1.51,13.59,4.29,None,In-store,Consumer
+CH20220396,2024-08-27,South,USA,Store_016,Premium Mint Box,White,Boxes,8,28.27,226.16,6.71,None,Online,Wholesale
+CH20220397,2022-04-29,North,Germany,Store_036,Silky Caramel Box,White,Seasonal,3,6.23,18.69,5.63,None,In-store,Consumer
+CH20220398,2024-03-06,South,UK,Store_016,Premium Hazelnut Truffle,Milk,Bars,8,3.15,25.2,6.65,None,In-store,Corporate
+CH20220399,2024-01-30,South,Canada,Store_006,Crunchy Strawberry Bar,Dark,Bars,5,23.15,115.75,-2.38,Holiday Promo,In-store,Corporate
+CH20220400,2024-02-12,North,Canada,Store_044,Crunchy Hazelnut Bundle,Dark,Bars,4,19.98,79.92,30.23,None,In-store,Consumer
+CH20220401,2023-03-21,East,USA,Store_031,Premium Strawberry Bar,Milk,Bars,4,8.44,33.76,0.79,Clearance,In-store,Consumer
+CH20220402,2023-01-25,West,India,Store_048,Crunchy Coconut Box,Milk,Boxes,12,22.97,275.64,34.42,Summer Sale,In-store,Consumer
+CH20220403,2023-02-23,Central,USA,Store_026,Silky Coconut Box,Milk,Gifts,7,1.78,12.46,-0.86,Clearance,In-store,Consumer
+CH20220404,2024-08-12,East,Australia,Store_035,Premium Coconut Box,Milk,Gifts,6,12.8,76.8,5.66,Clearance,In-store,Corporate
+CH20220405,2024-11-16,East,Germany,Store_032,Classic Mint Bar,White,Truffles,6,28.93,173.58,31.26,Loyalty Offer,In-store,Consumer
+CH20220406,2023-02-21,South,UK,Store_024,Silky Caramel Bar,Dark,Seasonal,4,8.4,33.6,8.92,Loyalty Offer,In-store,Corporate
+CH20220407,2022-10-26,North,UK,Store_002,Silky Coconut Box,White,Seasonal,12,6.58,78.96,14.42,None,Online,Consumer
+CH20220408,2024-05-05,North,USA,Store_019,Premium Hazelnut Bar,Milk,Boxes,7,11.01,77.07,-3.31,None,In-store,Consumer
+CH20220409,2023-05-19,East,Canada,Store_032,Crunchy Almond Truffle,White,Gifts,5,25.64,128.2,23.15,None,In-store,Wholesale
+CH20220410,2024-09-27,North,Australia,Store_047,Crunchy Strawberry Bundle,Milk,Truffles,3,21.91,65.73,-4.35,Buy1Get1,In-store,Consumer
+CH20220411,2023-12-23,West,USA,Store_011,Crunchy Coffee Bundle,White,Truffles,3,14.18,42.54,6.06,None,Online,Wholesale
+CH20220412,2022-05-01,South,India,Store_034,Classic Almond Bundle,White,Bars,1,20.34,20.34,2.67,None,Online,Consumer
+CH20220413,2024-04-24,North,Australia,Store_009,Premium Caramel Bundle,Dark,Boxes,1,2.62,2.62,0.41,Summer Sale,In-store,Consumer
+CH20220414,2023-03-24,South,Germany,Store_033,Premium Raisin Bar,Dark,Seasonal,11,23.76,261.36,0.18,None,In-store,Consumer
+CH20220415,2024-09-16,East,Germany,Store_043,Classic Hazelnut Bundle,Dark,Seasonal,9,22.9,206.1,32.91,None,Online,Wholesale
+CH20220416,2024-04-22,North,India,Store_001,Silky Strawberry Bar,White,Gifts,9,26.22,235.98,4.58,None,Online,Corporate
+CH20220417,2023-08-11,North,Canada,Store_002,Crunchy Mint Bite,White,Truffles,3,1.59,4.77,-0.32,None,Online,Consumer
+CH20220418,2022-08-08,North,Canada,Store_007,Classic Strawberry Bite,Dark,Boxes,10,15.34,153.4,-7.25,Buy1Get1,Online,Consumer
+CH20220419,2024-12-14,Central,UK,Store_017,Premium Almond Bite,Milk,Bars,6,23.45,140.7,53.78,None,In-store,Consumer
+CH20220420,2024-04-11,West,Canada,Store_030,Premium Sea Salt Truffle,White,Boxes,5,23.95,119.75,22.61,Holiday Promo,Online,Consumer
+CH20220421,2022-06-15,Central,Australia,Store_042,Crunchy Coconut Bundle,Dark,Bars,7,27.52,192.64,32.08,None,Online,Corporate
+CH20220422,2024-02-16,West,Canada,Store_025,Silky Orange Box,Dark,Bars,12,10.05,120.6,39.63,Clearance,In-store,Retailer
+CH20220423,2022-12-17,South,Germany,Store_006,Silky Sea Salt Box,White,Gifts,10,4.91,49.1,0.05,None,Online,Corporate
+CH20220424,2022-07-15,South,India,Store_034,Premium Caramel Bite,Dark,Seasonal,8,5.24,41.92,5.04,Holiday Promo,In-store,Wholesale
+CH20220425,2023-07-10,East,India,Store_003,Crunchy Mint Bar,Milk,Seasonal,10,24.27,242.7,37.04,Loyalty Offer,In-store,Retailer
+CH20220426,2022-03-09,North,UK,Store_012,Classic Hazelnut Bundle,Dark,Seasonal,3,20.3,60.9,13.24,None,Online,Consumer
+CH20220427,2024-03-26,South,UK,Store_005,Classic Coconut Box,White,Boxes,10,5.54,55.4,-5.19,Holiday Promo,In-store,Corporate
+CH20220428,2024-03-07,North,Canada,Store_044,Premium Coffee Bundle,Milk,Boxes,12,26.8,321.6,-19.39,Buy1Get1,In-store,Wholesale
+CH20220429,2022-06-10,South,Australia,Store_033,Premium Strawberry Bite,Dark,Bars,7,24.72,173.04,29.49,Buy1Get1,In-store,Consumer
+CH20220430,2023-04-21,South,UK,Store_005,Crunchy Hazelnut Bundle,White,Seasonal,7,24.79,173.53,22.5,None,In-store,Wholesale
+CH20220431,2023-10-31,North,Australia,Store_002,Premium Almond Bundle,Milk,Truffles,4,10.59,42.36,-0.56,Buy1Get1,Online,Consumer
+CH20220432,2023-12-30,North,Germany,Store_036,Silky Sea Salt Bar,Dark,Seasonal,11,7.8,85.8,-2.49,None,In-store,Corporate
+CH20220433,2024-02-18,South,Canada,Store_006,Premium Mint Bar,Dark,Bars,2,19.81,39.62,8.34,None,Online,Consumer
+CH20220434,2023-07-03,Central,Germany,Store_010,Crunchy Coffee Truffle,White,Boxes,12,29.39,352.68,76.56,None,Online,Consumer
+CH20220435,2024-03-08,South,UK,Store_021,Classic Mint Truffle,Dark,Bars,5,20.84,104.2,-6.79,None,Online,Consumer
+CH20220436,2024-06-29,South,UK,Store_024,Classic Mint Box,Dark,Bars,3,25.24,75.72,3.0,Holiday Promo,Online,Consumer
+CH20220437,2024-06-01,South,Canada,Store_029,Silky Coconut Truffle,White,Truffles,2,9.72,19.44,0.12,None,In-store,Corporate
+CH20220438,2022-02-23,South,UK,Store_006,Silky Coconut Box,Dark,Seasonal,10,28.2,282.0,94.64,Summer Sale,Online,Corporate
+CH20220439,2023-10-27,West,India,Store_025,Premium Orange Bundle,Milk,Truffles,2,8.4,16.8,5.94,Buy1Get1,In-store,Consumer
+CH20220440,2023-05-13,North,Canada,Store_037,Classic Coconut Bite,White,Truffles,3,13.85,41.55,5.41,Clearance,In-store,Consumer
+CH20220441,2022-10-12,Central,UK,Store_018,Premium Almond Bite,Milk,Boxes,2,29.32,58.64,-2.62,None,In-store,Corporate
+CH20220442,2022-12-09,North,UK,Store_028,Silky Caramel Truffle,Milk,Truffles,2,27.61,55.22,2.21,Clearance,In-store,Retailer
+CH20220443,2024-01-10,Central,USA,Store_017,Crunchy Coffee Bundle,White,Truffles,10,22.82,228.2,69.02,None,Online,Corporate
+CH20220444,2023-02-05,West,India,Store_030,Classic Coffee Bundle,Milk,Bars,7,9.7,67.9,21.37,None,Online,Consumer
+CH20220445,2023-11-12,East,Germany,Store_040,Premium Coffee Bundle,Milk,Gifts,7,21.35,149.45,25.46,None,In-store,Consumer
+CH20220446,2022-10-06,Central,UK,Store_020,Crunchy Hazelnut Bundle,White,Boxes,8,14.49,115.92,5.87,Holiday Promo,In-store,Consumer
+CH20220447,2023-10-06,North,Germany,Store_012,Premium Coffee Box,Milk,Truffles,10,22.5,225.0,-17.08,Clearance,Online,Corporate
+CH20220448,2023-05-12,South,Germany,Store_021,Premium Orange Box,Milk,Gifts,2,18.12,36.24,12.54,None,In-store,Consumer
+CH20220449,2023-02-14,West,Canada,Store_038,Classic Raisin Box,White,Seasonal,1,24.0,24.0,-1.98,Holiday Promo,Online,Wholesale
+CH20220450,2024-08-03,Central,USA,Store_046,Silky Sea Salt Truffle,Milk,Bars,7,16.03,112.21,-7.65,Summer Sale,In-store,Consumer
+CH20220451,2024-10-19,North,Australia,Store_009,Premium Mint Truffle,Dark,Gifts,11,3.54,38.94,13.82,Buy1Get1,Online,Wholesale
+CH20220452,2022-11-12,Central,Germany,Store_046,Premium Raisin Box,Dark,Truffles,10,17.5,175.0,27.78,None,In-store,Consumer
+CH20220453,2024-09-08,West,Germany,Store_038,Silky Strawberry Box,White,Truffles,9,23.4,210.6,42.32,Clearance,In-store,Consumer
+CH20220454,2022-03-17,South,Australia,Store_024,Silky Strawberry Truffle,White,Bars,2,19.23,38.46,7.53,Buy1Get1,In-store,Consumer
+CH20220455,2023-05-24,East,Australia,Store_043,Premium Coconut Bar,Dark,Seasonal,1,3.84,3.84,0.35,None,Online,Retailer
+CH20220456,2024-03-29,North,UK,Store_049,Silky Sea Salt Bar,Dark,Bars,2,18.34,36.68,9.97,None,Online,Consumer
+CH20220457,2023-06-14,South,Canada,Store_015,Crunchy Coconut Box,White,Seasonal,10,8.23,82.3,6.66,None,In-store,Consumer
+CH20220458,2023-03-29,South,UK,Store_029,Silky Hazelnut Bar,Milk,Seasonal,12,8.88,106.56,41.11,None,In-store,Consumer
+CH20220459,2024-10-21,Central,UK,Store_010,Classic Caramel Box,Milk,Bars,5,18.63,93.15,3.76,None,In-store,Consumer
+CH20220460,2024-05-01,South,India,Store_006,Crunchy Strawberry Box,Dark,Gifts,5,1.02,5.1,0.05,None,In-store,Consumer
+CH20220461,2023-12-04,West,USA,Store_030,Silky Coffee Bite,Milk,Gifts,8,24.24,193.92,36.07,None,In-store,Retailer
+CH20220462,2022-07-19,South,Australia,Store_029,Crunchy Mint Bite,Milk,Gifts,2,12.39,24.78,-1.4,Holiday Promo,In-store,Consumer
+CH20220463,2023-09-07,East,Australia,Store_003,Classic Mint Bundle,Dark,Gifts,11,15.62,171.82,57.92,None,Online,Retailer
+CH20220464,2022-08-12,North,USA,Store_044,Crunchy Strawberry Bundle,Dark,Seasonal,3,4.64,13.92,0.52,None,In-store,Consumer
+CH20220465,2022-11-24,Central,Canada,Store_022,Silky Caramel Bundle,Milk,Boxes,7,27.3,191.1,49.12,Holiday Promo,In-store,Wholesale
+CH20220466,2023-01-13,North,Australia,Store_012,Crunchy Almond Bite,Milk,Truffles,1,28.69,28.69,8.91,None,Online,Consumer
+CH20220467,2023-02-09,South,Canada,Store_029,Silky Caramel Bundle,Milk,Bars,12,8.32,99.84,-7.01,Holiday Promo,Online,Consumer
+CH20220468,2023-03-16,North,UK,Store_014,Crunchy Coconut Truffle,White,Bars,10,12.01,120.1,15.39,None,In-store,Consumer
+CH20220469,2022-07-28,East,USA,Store_035,Premium Coconut Bite,Milk,Boxes,8,22.73,181.84,-11.73,None,In-store,Retailer
+CH20220470,2022-08-22,Central,Australia,Store_017,Silky Mint Bar,White,Gifts,10,20.32,203.2,48.63,None,In-store,Consumer
+CH20220471,2024-03-06,East,Germany,Store_040,Crunchy Hazelnut Bar,Dark,Gifts,6,19.37,116.22,41.45,Holiday Promo,Online,Corporate
+CH20220472,2024-07-26,East,USA,Store_040,Crunchy Orange Truffle,White,Gifts,10,4.32,43.2,15.17,None,In-store,Consumer
+CH20220473,2022-06-23,North,USA,Store_044,Premium Coffee Bar,Dark,Boxes,5,1.14,5.7,0.63,None,In-store,Consumer
+CH20220474,2022-08-28,North,UK,Store_012,Crunchy Mint Truffle,Dark,Seasonal,7,2.08,14.56,-0.56,Holiday Promo,In-store,Corporate
+CH20220475,2024-05-06,North,USA,Store_039,Silky Raisin Truffle,Milk,Truffles,3,19.85,59.55,19.22,Buy1Get1,In-store,Corporate
+CH20220476,2024-09-23,East,Canada,Store_041,Crunchy Mint Truffle,White,Boxes,9,8.84,79.56,4.23,Summer Sale,In-store,Corporate
+CH20220477,2022-12-08,East,UK,Store_032,Classic Strawberry Bar,Dark,Gifts,8,24.81,198.48,65.26,Clearance,In-store,Consumer
+CH20220478,2022-04-20,West,India,Store_023,Silky Orange Bundle,Dark,Boxes,7,17.8,124.6,10.66,Holiday Promo,Online,Corporate
+CH20220479,2024-11-01,Central,Germany,Store_042,Silky Hazelnut Bundle,White,Truffles,7,11.74,82.18,-1.36,None,In-store,Wholesale
+CH20220480,2024-06-28,East,USA,Store_032,Classic Orange Box,White,Bars,4,10.9,43.6,-0.99,None,Online,Consumer
+CH20220481,2023-08-22,East,UK,Store_003,Premium Caramel Truffle,White,Gifts,3,10.75,32.25,-2.07,None,In-store,Corporate
+CH20220482,2024-07-25,North,Australia,Store_037,Crunchy Raisin Truffle,Milk,Seasonal,9,18.49,166.41,13.7,None,Online,Consumer
+CH20220483,2022-08-20,North,India,Store_037,Premium Almond Bite,White,Gifts,9,20.9,188.1,-5.59,None,In-store,Consumer
+CH20220484,2022-03-27,North,Australia,Store_049,Silky Sea Salt Truffle,White,Boxes,7,28.95,202.65,18.66,None,In-store,Consumer
+CH20220485,2022-07-29,West,Australia,Store_048,Crunchy Coconut Truffle,Dark,Gifts,1,5.47,5.47,-0.48,Summer Sale,In-store,Consumer
+CH20220486,2024-07-10,Central,UK,Store_017,Classic Orange Truffle,Milk,Bars,4,27.08,108.32,-4.54,Loyalty Offer,In-store,Wholesale
+CH20220487,2023-03-06,West,Canada,Store_048,Crunchy Mint Box,Milk,Seasonal,11,18.41,202.51,63.46,Loyalty Offer,In-store,Retailer
+CH20220488,2024-05-26,West,Canada,Store_011,Classic Strawberry Bar,Dark,Boxes,1,12.17,12.17,1.13,None,In-store,Consumer
+CH20220489,2023-12-20,East,UK,Store_035,Crunchy Hazelnut Truffle,White,Boxes,6,16.97,101.82,17.4,Summer Sale,Online,Consumer
+CH20220490,2023-08-23,North,Canada,Store_019,Premium Almond Bite,White,Bars,3,9.63,28.89,0.86,None,In-store,Consumer
+CH20220491,2024-04-22,South,UK,Store_004,Crunchy Almond Truffle,Dark,Boxes,4,8.69,34.76,13.32,Holiday Promo,In-store,Consumer
+CH20220492,2022-10-27,Central,UK,Store_046,Premium Sea Salt Bite,White,Truffles,8,4.86,38.88,4.74,Holiday Promo,In-store,Consumer
+CH20220493,2022-10-19,North,Australia,Store_037,Premium Almond Bite,White,Truffles,7,29.82,208.74,71.0,Holiday Promo,In-store,Consumer
+CH20220494,2024-07-14,South,Australia,Store_005,Crunchy Raisin Box,Dark,Truffles,9,6.68,60.12,5.87,None,In-store,Consumer
+CH20220495,2023-07-24,West,UK,Store_045,Silky Almond Box,Milk,Gifts,10,7.45,74.5,28.46,Clearance,Online,Consumer
+CH20220496,2022-01-06,Central,Australia,Store_050,Classic Orange Bite,White,Truffles,11,26.2,288.2,-9.99,Summer Sale,In-store,Corporate
+CH20220497,2024-01-04,South,Canada,Store_005,Silky Hazelnut Box,Dark,Truffles,4,8.85,35.4,11.98,Loyalty Offer,In-store,Consumer
+CH20220498,2024-10-10,Central,UK,Store_018,Premium Orange Truffle,Milk,Seasonal,10,29.44,294.4,41.72,Clearance,In-store,Consumer
+CH20220499,2022-09-25,North,Germany,Store_037,Premium Strawberry Truffle,White,Bars,1,9.14,9.14,0.01,Summer Sale,In-store,Consumer
+CH20220500,2022-07-23,East,Germany,Store_041,Classic Hazelnut Bundle,Dark,Boxes,8,15.18,121.44,22.91,Clearance,Online,Consumer
+CH20220501,2024-07-23,North,Germany,Store_001,Premium Hazelnut Box,White,Boxes,11,24.96,274.56,77.5,Holiday Promo,Online,Consumer
+CH20220502,2023-09-11,West,UK,Store_011,Classic Orange Bite,White,Gifts,5,3.99,19.95,6.52,None,Online,Wholesale
+CH20220503,2022-06-18,South,Australia,Store_024,Crunchy Almond Box,Dark,Bars,7,2.62,18.34,6.27,None,In-store,Consumer
+CH20220504,2023-09-18,North,Australia,Store_047,Crunchy Coconut Bite,Dark,Truffles,11,27.85,306.35,-27.71,None,Online,Corporate
+CH20220505,2022-07-06,Central,India,Store_046,Classic Hazelnut Bar,Dark,Truffles,2,21.02,42.04,-1.38,None,In-store,Wholesale
+CH20220506,2022-09-29,West,USA,Store_038,Silky Coffee Truffle,White,Truffles,1,8.94,8.94,0.05,Loyalty Offer,In-store,Retailer
+CH20220507,2022-01-17,West,UK,Store_045,Classic Coffee Bar,Milk,Boxes,8,20.56,164.48,51.69,None,In-store,Corporate
+CH20220508,2022-05-26,South,Germany,Store_015,Classic Orange Truffle,White,Bars,2,25.16,50.32,13.6,None,Online,Corporate
+CH20220509,2023-10-04,South,UK,Store_024,Classic Strawberry Bar,Milk,Boxes,11,20.03,220.33,62.37,Summer Sale,Online,Consumer
+CH20220510,2022-10-20,South,Canada,Store_005,Silky Coconut Bundle,Dark,Seasonal,11,15.04,165.44,-10.12,None,In-store,Consumer
+CH20220511,2022-12-03,South,UK,Store_029,Crunchy Coffee Bundle,Dark,Boxes,7,10.99,76.93,-3.42,Summer Sale,Online,Consumer
+CH20220512,2024-06-25,North,India,Store_014,Classic Mint Bar,Dark,Bars,10,28.69,286.9,46.27,None,In-store,Consumer
+CH20220513,2024-02-26,West,Germany,Store_023,Premium Coffee Bar,Dark,Boxes,5,24.0,120.0,30.43,None,In-store,Consumer
+CH20220514,2022-06-22,South,Canada,Store_016,Crunchy Hazelnut Bite,White,Seasonal,5,9.42,47.1,0.76,None,Online,Retailer
+CH20220515,2022-02-24,East,UK,Store_043,Premium Hazelnut Truffle,White,Seasonal,9,12.63,113.67,40.13,None,In-store,Consumer
+CH20220516,2023-01-22,West,Germany,Store_048,Premium Mint Bar,White,Bars,4,19.5,78.0,30.38,Holiday Promo,In-store,Consumer
+CH20220517,2024-10-10,West,India,Store_025,Premium Sea Salt Box,Milk,Seasonal,2,4.39,8.78,3.02,None,In-store,Consumer
+CH20220518,2024-12-17,North,UK,Store_001,Premium Coffee Box,Dark,Truffles,10,19.04,190.4,-12.21,Buy1Get1,In-store,Corporate
+CH20220519,2024-05-11,South,Canada,Store_024,Crunchy Orange Bundle,Dark,Truffles,2,24.82,49.64,14.99,Holiday Promo,In-store,Consumer
+CH20220520,2022-02-04,West,India,Store_038,Classic Hazelnut Bite,Milk,Boxes,1,23.44,23.44,0.84,None,In-store,Consumer
+CH20220521,2022-05-04,Central,Canada,Store_026,Premium Orange Bite,White,Seasonal,7,19.18,134.26,-9.78,Buy1Get1,In-store,Consumer
+CH20220522,2024-05-17,West,Germany,Store_045,Classic Orange Box,White,Seasonal,9,15.72,141.48,-10.83,None,Online,Consumer
+CH20220523,2022-11-09,Central,India,Store_018,Premium Mint Bundle,Dark,Seasonal,4,25.31,101.24,-9.93,None,Online,Consumer
+CH20220524,2022-11-15,East,UK,Store_035,Silky Hazelnut Bar,White,Bars,5,3.78,18.9,1.51,None,Online,Consumer
+CH20220525,2024-06-14,North,USA,Store_047,Classic Sea Salt Bundle,Dark,Bars,7,23.84,166.88,57.73,None,Online,Consumer
+CH20220526,2022-08-26,West,Canada,Store_030,Crunchy Caramel Bar,Dark,Gifts,11,28.95,318.45,-17.63,Buy1Get1,In-store,Consumer
+CH20220527,2022-12-26,Central,India,Store_008,Crunchy Coffee Box,Dark,Bars,3,19.28,57.84,14.57,None,In-store,Corporate
+CH20220528,2024-10-13,West,Canada,Store_023,Silky Coffee Truffle,White,Gifts,3,20.26,60.78,23.28,Summer Sale,Online,Corporate
+CH20220529,2024-02-01,North,Australia,Store_009,Crunchy Raisin Bundle,Milk,Bars,1,9.5,9.5,-0.45,Summer Sale,Online,Consumer
+CH20220530,2023-11-18,North,UK,Store_028,Silky Coffee Bundle,Dark,Gifts,12,11.31,135.72,51.36,None,In-store,Consumer
+CH20220531,2022-06-07,East,Germany,Store_032,Silky Coffee Bar,Milk,Bars,8,6.9,55.2,4.66,None,In-store,Corporate
+CH20220532,2022-12-08,South,USA,Store_024,Premium Almond Bar,Dark,Seasonal,11,12.96,142.56,44.35,Clearance,In-store,Corporate
+CH20220533,2022-08-25,South,Australia,Store_015,Silky Coffee Bar,Dark,Bars,1,14.59,14.59,4.96,None,Online,Consumer
+CH20220534,2023-05-16,East,Germany,Store_003,Premium Coconut Bite,Milk,Boxes,3,9.42,28.26,-0.9,Buy1Get1,Online,Consumer
+CH20220535,2022-03-14,North,Australia,Store_036,Crunchy Strawberry Bundle,White,Truffles,4,19.63,78.52,7.66,Buy1Get1,In-store,Wholesale
+CH20220536,2023-10-22,South,Germany,Store_016,Crunchy Coffee Bundle,Milk,Gifts,2,9.19,18.38,1.54,None,In-store,Consumer
+CH20220537,2024-02-03,Central,Canada,Store_008,Crunchy Orange Truffle,Dark,Boxes,4,8.61,34.44,10.94,None,In-store,Consumer
+CH20220538,2024-11-22,East,Germany,Store_003,Classic Almond Truffle,Milk,Gifts,5,1.36,6.8,-0.26,None,In-store,Consumer
+CH20220539,2023-11-02,South,Canada,Store_006,Silky Almond Box,Dark,Gifts,4,16.3,65.2,12.88,None,In-store,Retailer
+CH20220540,2023-08-21,North,UK,Store_037,Crunchy Strawberry Bundle,White,Boxes,8,15.96,127.68,30.49,None,Online,Corporate
+CH20220541,2024-01-25,West,Germany,Store_038,Crunchy Raisin Truffle,Dark,Seasonal,4,16.02,64.08,24.86,None,In-store,Corporate
+CH20220542,2022-11-05,North,Germany,Store_001,Classic Caramel Box,Dark,Seasonal,6,24.37,146.22,-5.83,None,In-store,Consumer
+CH20220543,2022-01-20,Central,India,Store_022,Crunchy Coconut Bundle,White,Truffles,12,23.38,280.56,44.6,None,In-store,Consumer
+CH20220544,2023-09-22,North,USA,Store_007,Silky Strawberry Bar,Dark,Truffles,8,9.55,76.4,17.05,Loyalty Offer,Online,Consumer
+CH20220545,2022-05-03,Central,Australia,Store_010,Premium Orange Box,Dark,Bars,4,27.04,108.16,31.54,Summer Sale,In-store,Consumer
+CH20220546,2024-11-30,East,Australia,Store_027,Premium Raisin Bar,Milk,Bars,10,9.65,96.5,-6.48,None,In-store,Consumer
+CH20220547,2022-07-15,South,USA,Store_033,Crunchy Sea Salt Bite,Milk,Bars,10,22.63,226.3,30.98,None,Online,Retailer
+CH20220548,2022-05-08,North,Australia,Store_028,Classic Coffee Bite,Dark,Gifts,5,23.73,118.65,46.95,None,Online,Consumer
+CH20220549,2023-10-08,Central,Australia,Store_026,Crunchy Strawberry Bite,Milk,Gifts,8,11.48,91.84,1.17,None,In-store,Consumer
+CH20220550,2023-07-11,South,India,Store_015,Premium Hazelnut Box,Dark,Seasonal,2,23.61,47.22,8.93,None,Online,Consumer
+CH20220551,2022-11-15,North,USA,Store_007,Silky Almond Bar,Milk,Gifts,7,12.13,84.91,20.13,None,In-store,Retailer
+CH20220552,2022-09-05,East,UK,Store_035,Crunchy Raisin Truffle,Dark,Truffles,5,9.28,46.4,6.26,Clearance,Online,Consumer
+CH20220553,2024-08-06,Central,India,Store_017,Classic Orange Bite,Dark,Gifts,12,5.1,61.2,-5.88,Holiday Promo,In-store,Consumer
+CH20220554,2022-03-24,North,UK,Store_014,Classic Strawberry Truffle,Dark,Boxes,6,28.77,172.62,28.45,None,In-store,Corporate
+CH20220555,2024-03-22,South,India,Store_033,Crunchy Orange Bite,Milk,Gifts,3,3.03,9.09,0.34,Summer Sale,In-store,Consumer
+CH20220556,2022-03-05,Central,Germany,Store_026,Silky Coconut Truffle,White,Seasonal,4,13.44,53.76,-4.2,None,In-store,Consumer
+CH20220557,2022-07-13,West,India,Store_030,Classic Strawberry Bar,Dark,Bars,1,2.26,2.26,0.73,Loyalty Offer,Online,Wholesale
+CH20220558,2023-04-01,North,USA,Store_009,Silky Hazelnut Truffle,Milk,Bars,10,7.87,78.7,29.93,None,Online,Retailer
+CH20220559,2023-06-15,South,India,Store_005,Classic Almond Box,Dark,Truffles,3,21.58,64.74,25.29,Holiday Promo,In-store,Consumer
+CH20220560,2022-07-08,Central,India,Store_022,Classic Sea Salt Bar,Milk,Bars,3,18.13,54.39,-3.45,Holiday Promo,Online,Consumer
+CH20220561,2024-06-06,North,Germany,Store_047,Silky Mint Truffle,Dark,Truffles,11,23.94,263.34,93.21,Loyalty Offer,Online,Consumer
+CH20220562,2024-05-23,North,UK,Store_012,Premium Hazelnut Bundle,Dark,Gifts,5,29.34,146.7,40.88,None,In-store,Corporate
+CH20220563,2024-07-02,Central,India,Store_010,Crunchy Caramel Truffle,White,Seasonal,4,8.02,32.08,7.07,Buy1Get1,In-store,Consumer
+CH20220564,2023-08-28,East,Germany,Store_032,Silky Coconut Bar,Milk,Bars,2,23.33,46.66,6.97,None,In-store,Consumer
+CH20220565,2023-07-27,West,USA,Store_025,Silky Caramel Truffle,Dark,Seasonal,4,27.84,111.36,1.6,Holiday Promo,In-store,Consumer
+CH20220566,2022-02-09,West,Australia,Store_025,Premium Coconut Box,Milk,Seasonal,8,25.56,204.48,54.07,None,In-store,Consumer
+CH20220567,2023-12-06,North,Canada,Store_037,Premium Coffee Truffle,Milk,Gifts,3,14.84,44.52,10.29,None,In-store,Consumer
+CH20220568,2022-02-23,South,Canada,Store_021,Premium Caramel Box,Dark,Gifts,1,27.65,27.65,10.97,None,Online,Consumer
+CH20220569,2024-08-24,South,UK,Store_034,Crunchy Raisin Box,White,Boxes,3,12.26,36.78,10.19,Clearance,Online,Consumer
+CH20220570,2022-07-25,South,Australia,Store_016,Premium Sea Salt Box,Milk,Seasonal,12,11.23,134.76,39.59,None,In-store,Consumer
+CH20220571,2022-04-25,North,USA,Store_049,Silky Raisin Truffle,Milk,Gifts,3,19.97,59.91,1.21,None,Online,Consumer
+CH20220572,2022-12-27,South,Canada,Store_016,Premium Coffee Box,White,Gifts,10,15.57,155.7,1.62,None,In-store,Consumer
+CH20220573,2022-02-27,Central,Australia,Store_046,Premium Coconut Bar,White,Seasonal,3,26.11,78.33,3.23,Loyalty Offer,In-store,Consumer
+CH20220574,2023-01-21,East,Canada,Store_032,Premium Mint Bundle,Dark,Truffles,1,17.74,17.74,2.81,Summer Sale,In-store,Consumer
+CH20220575,2022-07-04,South,USA,Store_004,Crunchy Hazelnut Bundle,Dark,Bars,9,26.91,242.19,90.39,Clearance,In-store,Corporate
+CH20220576,2024-09-05,North,UK,Store_001,Crunchy Caramel Truffle,Dark,Boxes,6,14.71,88.26,13.13,None,In-store,Consumer
+CH20220577,2022-12-30,South,India,Store_021,Classic Caramel Bar,Dark,Seasonal,12,10.48,125.76,41.19,None,In-store,Consumer
+CH20220578,2022-10-18,Central,India,Store_050,Silky Coffee Bundle,Milk,Bars,6,28.27,169.62,26.03,None,Online,Wholesale
+CH20220579,2024-03-21,West,India,Store_038,Premium Strawberry Box,Milk,Gifts,3,10.5,31.5,7.77,Summer Sale,Online,Consumer
+CH20220580,2022-11-19,North,Germany,Store_047,Crunchy Sea Salt Bite,Milk,Gifts,3,26.38,79.14,13.42,None,In-store,Consumer
+CH20220581,2024-01-01,South,Australia,Store_015,Crunchy Hazelnut Bar,Dark,Truffles,5,4.53,22.65,6.4,None,In-store,Consumer
+CH20220582,2023-08-27,North,USA,Store_009,Crunchy Strawberry Box,Dark,Seasonal,7,2.4,16.8,6.49,None,In-store,Consumer
+CH20220583,2022-03-08,North,Canada,Store_012,Premium Coffee Box,White,Boxes,11,7.53,82.83,-8.22,Buy1Get1,Online,Consumer
+CH20220584,2022-08-02,East,USA,Store_032,Premium Coffee Bundle,White,Bars,4,20.16,80.64,21.85,Summer Sale,In-store,Consumer
+CH20220585,2023-12-12,South,USA,Store_021,Crunchy Sea Salt Truffle,Dark,Gifts,8,10.3,82.4,21.12,Summer Sale,In-store,Consumer
+CH20220586,2022-01-24,Central,USA,Store_017,Premium Sea Salt Bite,White,Bars,6,27.14,162.84,49.4,Loyalty Offer,Online,Consumer
+CH20220587,2023-06-10,North,Australia,Store_007,Classic Hazelnut Bar,Dark,Truffles,8,18.05,144.4,33.29,None,In-store,Corporate
+CH20220588,2024-05-09,West,Germany,Store_011,Silky Mint Box,Milk,Gifts,9,5.69,51.21,14.87,Holiday Promo,Online,Consumer
+CH20220589,2024-02-08,North,Germany,Store_007,Silky Raisin Truffle,White,Boxes,3,8.55,25.65,5.15,None,Online,Corporate
+CH20220590,2024-07-13,South,India,Store_005,Premium Mint Bar,Dark,Gifts,5,3.79,18.95,2.97,None,In-store,Retailer
+CH20220591,2022-08-03,South,UK,Store_005,Classic Coconut Bite,Milk,Boxes,12,24.96,299.52,74.46,Buy1Get1,In-store,Retailer
+CH20220592,2022-06-03,North,India,Store_036,Premium Strawberry Box,White,Seasonal,8,21.08,168.64,44.6,Clearance,In-store,Wholesale
+CH20220593,2022-03-05,North,Australia,Store_028,Classic Coconut Truffle,White,Truffles,3,6.5,19.5,1.42,None,Online,Wholesale
+CH20220594,2022-04-20,North,UK,Store_007,Premium Hazelnut Truffle,Dark,Truffles,12,21.27,255.24,67.26,Holiday Promo,Online,Consumer
+CH20220595,2023-06-28,East,UK,Store_043,Premium Mint Box,Dark,Bars,1,11.91,11.91,-0.22,Summer Sale,Online,Consumer
+CH20220596,2024-03-15,North,Canada,Store_037,Silky Mint Bar,Dark,Bars,6,1.54,9.24,2.95,None,Online,Retailer
+CH20220597,2022-01-08,North,India,Store_028,Premium Mint Bar,White,Seasonal,8,13.58,108.64,1.9,Buy1Get1,Online,Consumer
+CH20220598,2023-02-13,North,India,Store_007,Premium Hazelnut Truffle,Dark,Gifts,2,29.04,58.08,-4.31,None,Online,Wholesale
+CH20220599,2024-08-27,Central,UK,Store_008,Silky Hazelnut Box,Milk,Truffles,11,6.03,66.33,19.9,Holiday Promo,In-store,Consumer
+CH20220600,2023-06-27,South,Australia,Store_006,Silky Strawberry Bundle,Milk,Boxes,6,26.07,156.42,-3.34,None,In-store,Wholesale
+CH20220601,2024-02-21,South,USA,Store_024,Silky Sea Salt Bundle,Dark,Gifts,8,20.44,163.52,48.78,None,Online,Consumer
+CH20220602,2024-08-10,Central,USA,Store_017,Premium Almond Bite,White,Bars,3,25.12,75.36,26.61,None,Online,Consumer
+CH20220603,2022-07-18,South,Australia,Store_006,Premium Strawberry Bite,White,Truffles,10,16.83,168.3,7.37,None,In-store,Consumer
+CH20220604,2023-04-11,North,India,Store_036,Premium Raisin Bundle,White,Truffles,9,10.55,94.95,25.29,None,In-store,Corporate
+CH20220605,2024-08-30,North,USA,Store_037,Silky Orange Box,Milk,Bars,7,9.14,63.98,7.45,Buy1Get1,In-store,Consumer
+CH20220606,2022-03-13,South,Canada,Store_033,Silky Coffee Truffle,White,Seasonal,3,11.72,35.16,13.09,Holiday Promo,Online,Consumer
+CH20220607,2022-09-04,North,Germany,Store_049,Classic Coconut Bundle,Dark,Boxes,4,6.61,26.44,2.89,Summer Sale,In-store,Consumer
+CH20220608,2022-09-16,East,Germany,Store_003,Classic Orange Bar,White,Truffles,4,8.87,35.48,4.12,Loyalty Offer,In-store,Consumer
+CH20220609,2022-10-30,North,UK,Store_039,Premium Coffee Box,White,Bars,2,6.04,12.08,4.65,None,In-store,Corporate
+CH20220610,2024-03-05,North,Germany,Store_036,Silky Coconut Box,Milk,Gifts,9,21.37,192.33,21.42,None,In-store,Consumer
+CH20220611,2024-07-27,North,Australia,Store_001,Crunchy Caramel Bundle,White,Seasonal,7,6.8,47.6,6.74,None,In-store,Corporate
+CH20220612,2022-08-19,East,USA,Store_027,Classic Strawberry Truffle,White,Seasonal,10,29.08,290.8,58.69,None,In-store,Retailer
+CH20220613,2022-07-25,North,Canada,Store_007,Crunchy Raisin Bundle,Dark,Gifts,9,9.48,85.32,-4.6,Holiday Promo,Online,Consumer
+CH20220614,2023-12-06,East,UK,Store_027,Premium Raisin Bite,White,Truffles,10,8.61,86.1,-7.96,Loyalty Offer,In-store,Corporate
+CH20220615,2024-08-26,East,USA,Store_003,Premium Orange Bar,Milk,Boxes,10,21.43,214.3,43.93,None,In-store,Consumer
+CH20220616,2024-04-02,East,Germany,Store_003,Premium Coffee Bundle,White,Boxes,1,26.09,26.09,9.74,None,In-store,Retailer
+CH20220617,2024-08-31,Central,UK,Store_018,Classic Caramel Bar,Milk,Gifts,5,22.31,111.55,38.09,None,In-store,Corporate
+CH20220618,2023-07-29,East,Australia,Store_032,Crunchy Mint Bar,Dark,Boxes,3,20.66,61.98,6.45,None,In-store,Consumer
+CH20220619,2023-09-08,West,Germany,Store_048,Crunchy Raisin Bite,Milk,Gifts,12,13.95,167.4,63.41,None,Online,Consumer
+CH20220620,2024-05-03,North,Australia,Store_039,Classic Orange Truffle,Dark,Truffles,4,20.44,81.76,31.76,None,In-store,Consumer
+CH20220621,2024-04-13,West,Germany,Store_048,Crunchy Coconut Bundle,White,Gifts,1,3.5,3.5,0.96,Clearance,In-store,Consumer
+CH20220622,2024-11-21,West,India,Store_011,Premium Mint Bundle,White,Seasonal,7,13.48,94.36,24.7,None,In-store,Consumer
+CH20220623,2022-10-05,Central,Canada,Store_050,Silky Raisin Bar,Dark,Boxes,4,19.42,77.68,1.63,Buy1Get1,In-store,Consumer
+CH20220624,2023-02-16,South,USA,Store_004,Classic Caramel Bite,Milk,Bars,6,26.42,158.52,42.7,None,In-store,Consumer
+CH20220625,2023-02-12,Central,UK,Store_018,Silky Almond Bite,White,Truffles,11,8.71,95.81,2.28,None,In-store,Corporate
+CH20220626,2022-09-11,North,India,Store_044,Premium Sea Salt Box,Milk,Truffles,10,18.52,185.2,43.79,None,Online,Wholesale
+CH20220627,2024-07-02,North,Germany,Store_012,Crunchy Hazelnut Bar,White,Gifts,6,24.31,145.86,45.43,Loyalty Offer,In-store,Consumer
+CH20220628,2022-12-01,Central,Australia,Store_017,Crunchy Mint Box,Dark,Gifts,1,18.81,18.81,5.11,Buy1Get1,In-store,Consumer
+CH20220629,2024-03-02,South,USA,Store_004,Silky Raisin Box,Dark,Boxes,11,11.64,128.04,46.14,Holiday Promo,In-store,Consumer
+CH20220630,2023-04-07,North,USA,Store_044,Premium Almond Bite,White,Truffles,9,11.56,104.04,36.17,Buy1Get1,Online,Consumer
+CH20220631,2022-02-11,Central,Australia,Store_050,Classic Hazelnut Truffle,Milk,Boxes,11,19.2,211.2,5.11,Buy1Get1,In-store,Consumer
+CH20220632,2022-12-21,North,India,Store_039,Premium Caramel Truffle,Milk,Seasonal,5,19.76,98.8,36.37,None,Online,Consumer
+CH20220633,2023-07-18,North,Germany,Store_028,Premium Strawberry Bundle,Milk,Gifts,4,13.76,55.04,-4.9,None,In-store,Consumer
+CH20220634,2024-08-13,Central,Australia,Store_020,Silky Coffee Bite,White,Truffles,10,15.14,151.4,55.04,None,Online,Consumer
+CH20220635,2022-07-29,North,Canada,Store_001,Crunchy Almond Bundle,Milk,Seasonal,11,19.93,219.23,6.6,None,In-store,Consumer
+CH20220636,2023-08-02,Central,Australia,Store_020,Classic Mint Truffle,Milk,Bars,6,6.22,37.32,8.66,Clearance,Online,Corporate
+CH20220637,2023-07-21,East,UK,Store_041,Premium Orange Bar,Milk,Gifts,4,4.02,16.08,0.72,None,In-store,Consumer
+CH20220638,2022-11-04,South,USA,Store_034,Classic Sea Salt Bundle,White,Truffles,11,16.44,180.84,14.19,None,Online,Corporate
+CH20220639,2023-10-17,North,USA,Store_044,Crunchy Coffee Bundle,Dark,Truffles,5,9.79,48.95,17.47,Loyalty Offer,In-store,Consumer
+CH20220640,2023-06-16,East,Germany,Store_027,Premium Raisin Bundle,White,Bars,10,15.56,155.6,57.66,Clearance,In-store,Consumer
+CH20220641,2023-01-24,Central,Australia,Store_022,Crunchy Coffee Truffle,Dark,Seasonal,11,16.96,186.56,28.28,None,Online,Corporate
+CH20220642,2024-09-01,East,UK,Store_043,Silky Mint Bundle,Milk,Boxes,11,25.27,277.97,91.56,Buy1Get1,In-store,Consumer
+CH20220643,2023-01-06,North,India,Store_019,Silky Orange Bar,Dark,Gifts,12,5.48,65.76,15.57,None,Online,Consumer
+CH20220644,2023-01-10,North,UK,Store_044,Crunchy Almond Truffle,Dark,Boxes,6,4.23,25.38,-0.44,None,Online,Corporate
+CH20220645,2023-04-03,West,UK,Store_048,Silky Caramel Truffle,Milk,Gifts,5,15.84,79.2,-1.53,None,In-store,Consumer
+CH20220646,2023-08-26,West,India,Store_030,Silky Orange Bar,Dark,Seasonal,10,26.81,268.1,5.57,None,In-store,Consumer
+CH20220647,2022-05-26,East,USA,Store_031,Silky Mint Bite,Dark,Truffles,9,15.96,143.64,29.28,None,In-store,Consumer
+CH20220648,2023-09-04,East,India,Store_027,Classic Strawberry Bite,Dark,Boxes,6,7.64,45.84,0.45,Loyalty Offer,Online,Consumer
+CH20220649,2024-04-18,North,Germany,Store_037,Classic Strawberry Box,Milk,Boxes,2,12.94,25.88,2.96,None,Online,Corporate
+CH20220650,2024-09-25,Central,Australia,Store_022,Classic Raisin Bar,Milk,Bars,1,5.81,5.81,0.87,None,Online,Consumer
+CH20220651,2024-07-14,Central,USA,Store_018,Crunchy Coconut Bundle,Dark,Seasonal,3,16.35,49.05,-2.07,Holiday Promo,In-store,Consumer
+CH20220652,2024-09-29,North,India,Store_049,Classic Coffee Bite,White,Truffles,11,4.97,54.67,13.45,None,In-store,Wholesale
+CH20220653,2024-05-29,Central,Germany,Store_026,Silky Orange Truffle,Milk,Bars,1,6.77,6.77,1.04,None,In-store,Corporate
+CH20220654,2024-12-29,North,Australia,Store_013,Premium Raisin Bar,Dark,Gifts,9,2.82,25.38,3.48,Holiday Promo,Online,Corporate
+CH20220655,2023-01-26,North,Australia,Store_002,Classic Hazelnut Box,White,Boxes,4,8.2,32.8,-3.12,Buy1Get1,In-store,Wholesale
+CH20220656,2023-12-07,Central,USA,Store_020,Classic Mint Box,Milk,Seasonal,10,24.78,247.8,79.71,None,In-store,Corporate
+CH20220657,2023-09-19,West,India,Store_011,Classic Sea Salt Box,Milk,Gifts,8,13.98,111.84,-0.93,Clearance,Online,Consumer
+CH20220658,2024-12-01,North,Canada,Store_039,Premium Strawberry Box,Milk,Boxes,6,3.01,18.06,1.7,Summer Sale,Online,Consumer
+CH20220659,2024-09-30,West,USA,Store_023,Classic Coconut Truffle,Milk,Bars,4,2.76,11.04,3.74,None,In-store,Retailer
+CH20220660,2023-04-05,North,USA,Store_047,Premium Hazelnut Bundle,White,Bars,10,2.74,27.4,6.14,None,In-store,Wholesale
+CH20220661,2024-10-30,West,India,Store_011,Premium Coconut Bite,White,Bars,7,13.46,94.22,37.56,Holiday Promo,In-store,Consumer
+CH20220662,2023-06-08,Central,Canada,Store_050,Crunchy Caramel Bundle,Dark,Seasonal,1,11.04,11.04,0.95,None,In-store,Consumer
+CH20220663,2022-08-10,Central,India,Store_042,Classic Sea Salt Truffle,White,Bars,7,21.9,153.3,35.01,Buy1Get1,In-store,Consumer
+CH20220664,2024-06-28,West,India,Store_025,Silky Coconut Bar,Milk,Truffles,12,20.12,241.44,34.28,None,Online,Corporate
+CH20220665,2022-11-10,North,Australia,Store_014,Crunchy Mint Bar,White,Bars,5,16.81,84.05,-5.61,Summer Sale,In-store,Corporate
+CH20220666,2024-05-11,East,India,Store_043,Crunchy Almond Bundle,White,Gifts,10,22.75,227.5,68.59,None,In-store,Corporate
+CH20220667,2022-10-08,East,India,Store_027,Silky Coffee Bar,White,Seasonal,2,18.92,37.84,10.26,None,In-store,Wholesale
+CH20220668,2023-08-02,Central,India,Store_008,Silky Mint Truffle,Dark,Seasonal,4,22.7,90.8,32.15,Summer Sale,In-store,Corporate
+CH20220669,2023-06-23,South,USA,Store_034,Premium Coconut Box,White,Truffles,5,26.76,133.8,25.34,Holiday Promo,In-store,Consumer
+CH20220670,2022-11-25,East,Canada,Store_003,Silky Mint Truffle,Dark,Truffles,6,21.72,130.32,4.62,None,In-store,Consumer
+CH20220671,2023-04-26,North,India,Store_001,Crunchy Orange Box,Dark,Bars,10,7.08,70.8,7.96,Clearance,In-store,Consumer
+CH20220672,2024-10-08,Central,India,Store_010,Crunchy Raisin Bundle,White,Bars,12,3.05,36.6,9.08,None,Online,Corporate
+CH20220673,2022-07-27,Central,Australia,Store_017,Premium Caramel Bundle,Milk,Gifts,5,24.05,120.25,4.33,Buy1Get1,In-store,Retailer
+CH20220674,2024-08-08,South,India,Store_004,Classic Coconut Bundle,Dark,Gifts,6,19.38,116.28,7.24,None,In-store,Corporate
+CH20220675,2023-10-03,North,Australia,Store_028,Classic Mint Bundle,Dark,Bars,1,7.19,7.19,1.42,None,Online,Wholesale
+CH20220676,2022-10-11,East,Australia,Store_043,Classic Coconut Bite,Milk,Gifts,8,23.52,188.16,52.76,None,In-store,Corporate
+CH20220677,2023-07-04,North,India,Store_047,Premium Raisin Bar,Milk,Boxes,2,11.56,23.12,2.69,None,In-store,Consumer
+CH20220678,2024-03-31,Central,Germany,Store_026,Premium Almond Bundle,Milk,Truffles,7,26.47,185.29,4.02,Holiday Promo,In-store,Corporate
+CH20220679,2022-12-08,Central,USA,Store_008,Crunchy Mint Bite,White,Bars,3,10.23,30.69,10.71,Clearance,In-store,Retailer
+CH20220680,2022-08-01,East,Canada,Store_027,Silky Orange Bite,White,Truffles,3,29.89,89.67,28.04,Summer Sale,In-store,Consumer
+CH20220681,2024-02-17,Central,UK,Store_050,Crunchy Caramel Box,Dark,Boxes,8,2.76,22.08,-1.16,Loyalty Offer,In-store,Corporate
+CH20220682,2024-09-26,Central,Germany,Store_008,Silky Sea Salt Truffle,Dark,Bars,5,24.35,121.75,40.06,Loyalty Offer,In-store,Consumer
+CH20220683,2023-10-06,North,Australia,Store_001,Crunchy Orange Bite,White,Seasonal,12,12.81,153.72,-5.37,None,In-store,Corporate
+CH20220684,2023-04-04,East,UK,Store_043,Silky Coffee Truffle,White,Seasonal,2,17.33,34.66,1.95,Buy1Get1,In-store,Consumer
+CH20220685,2024-06-05,East,Australia,Store_043,Premium Sea Salt Bite,Milk,Gifts,11,23.12,254.32,53.88,Summer Sale,In-store,Wholesale
+CH20220686,2024-02-28,Central,Canada,Store_010,Crunchy Caramel Box,Dark,Bars,11,18.89,207.79,37.75,Holiday Promo,Online,Consumer
+CH20220687,2022-11-18,South,Germany,Store_033,Silky Mint Box,Dark,Bars,8,17.76,142.08,56.17,Summer Sale,In-store,Corporate
+CH20220688,2023-10-19,South,UK,Store_016,Premium Orange Box,Dark,Seasonal,4,12.17,48.68,0.7,Holiday Promo,Online,Retailer
+CH20220689,2024-02-15,Central,USA,Store_026,Classic Orange Bar,Milk,Truffles,10,10.78,107.8,17.66,None,Online,Retailer
+CH20220690,2024-07-06,South,Germany,Store_006,Silky Sea Salt Bundle,Milk,Bars,8,19.77,158.16,47.8,Buy1Get1,In-store,Consumer
+CH20220691,2022-02-06,North,Germany,Store_007,Silky Caramel Bar,Dark,Seasonal,9,14.08,126.72,30.08,Buy1Get1,In-store,Retailer
+CH20220692,2022-01-01,South,Canada,Store_006,Crunchy Caramel Bite,White,Gifts,9,5.69,51.21,7.69,Buy1Get1,Online,Consumer
+CH20220693,2023-02-28,Central,Australia,Store_042,Silky Almond Box,Milk,Gifts,1,8.84,8.84,-0.19,Holiday Promo,In-store,Consumer
+CH20220694,2023-04-02,West,UK,Store_030,Silky Coconut Bite,White,Seasonal,8,21.39,171.12,21.83,Buy1Get1,Online,Consumer
+CH20220695,2024-01-15,Central,Germany,Store_046,Classic Mint Bundle,Dark,Boxes,1,1.36,1.36,0.39,Holiday Promo,Online,Wholesale
+CH20220696,2023-12-01,West,Australia,Store_023,Premium Orange Bundle,White,Seasonal,6,24.24,145.44,55.33,None,In-store,Consumer
+CH20220697,2022-08-06,East,USA,Store_003,Silky Mint Box,Dark,Truffles,2,5.29,10.58,1.97,None,Online,Consumer
+CH20220698,2023-06-05,East,USA,Store_040,Classic Raisin Bite,Dark,Truffles,4,18.11,72.44,5.61,None,In-store,Consumer
+CH20220699,2024-07-25,North,Australia,Store_013,Premium Strawberry Box,Dark,Truffles,1,3.27,3.27,0.67,Clearance,Online,Corporate
+CH20220700,2022-09-10,Central,Germany,Store_050,Silky Almond Truffle,White,Seasonal,9,6.97,62.73,20.79,Clearance,In-store,Corporate
+CH20220701,2022-10-03,East,India,Store_032,Silky Strawberry Bar,White,Bars,9,9.17,82.53,24.87,Loyalty Offer,In-store,Wholesale
+CH20220702,2024-06-05,West,Germany,Store_038,Silky Coffee Bar,Dark,Seasonal,3,18.98,56.94,22.02,None,Online,Consumer
+CH20220703,2022-09-20,North,Germany,Store_007,Crunchy Almond Bite,White,Seasonal,6,10.59,63.54,-4.22,Loyalty Offer,Online,Wholesale
+CH20220704,2024-10-29,West,Germany,Store_025,Crunchy Caramel Bar,White,Boxes,5,28.19,140.95,-8.1,None,In-store,Consumer
+CH20220705,2024-03-25,Central,UK,Store_022,Silky Almond Bar,Dark,Boxes,7,7.5,52.5,7.06,None,In-store,Consumer
+CH20220706,2024-11-15,Central,Australia,Store_020,Silky Coconut Bar,Milk,Seasonal,11,5.1,56.1,21.68,Summer Sale,Online,Consumer
+CH20220707,2023-03-22,North,USA,Store_013,Crunchy Caramel Bundle,White,Gifts,11,8.93,98.23,29.39,None,In-store,Consumer
+CH20220708,2023-12-09,North,USA,Store_044,Crunchy Coffee Box,White,Boxes,9,4.59,41.31,1.17,None,Online,Consumer
+CH20220709,2023-10-23,Central,India,Store_046,Crunchy Coconut Bundle,Milk,Seasonal,8,6.95,55.6,16.93,None,In-store,Wholesale
+CH20220710,2024-05-04,North,Australia,Store_044,Silky Strawberry Box,Milk,Truffles,1,5.32,5.32,-0.31,None,In-store,Consumer
+CH20220711,2024-12-06,North,India,Store_007,Premium Raisin Truffle,Dark,Bars,11,24.27,266.97,-8.39,Holiday Promo,In-store,Consumer
+CH20220712,2022-04-26,North,UK,Store_013,Crunchy Coconut Truffle,Dark,Gifts,11,19.02,209.22,7.7,None,In-store,Consumer
+CH20220713,2023-05-29,Central,India,Store_010,Crunchy Mint Box,Milk,Boxes,9,9.75,87.75,27.31,None,In-store,Consumer
+CH20220714,2022-03-08,West,Germany,Store_023,Classic Mint Box,White,Seasonal,4,21.97,87.88,16.45,Buy1Get1,Online,Wholesale
+CH20220715,2024-03-07,South,Canada,Store_016,Crunchy Mint Bite,Milk,Bars,7,9.97,69.79,11.8,Summer Sale,Online,Wholesale
+CH20220716,2024-03-04,East,Australia,Store_027,Premium Coffee Bar,White,Bars,1,11.65,11.65,-0.03,None,Online,Consumer
+CH20220717,2023-05-30,North,Canada,Store_013,Crunchy Raisin Bundle,Milk,Boxes,11,14.91,164.01,52.34,None,Online,Consumer
+CH20220718,2024-01-24,North,Canada,Store_049,Silky Strawberry Bundle,White,Seasonal,4,10.38,41.52,5.27,Summer Sale,In-store,Consumer
+CH20220719,2023-02-01,North,Germany,Store_019,Classic Raisin Bar,White,Bars,3,28.58,85.74,-1.05,Holiday Promo,In-store,Consumer
+CH20220720,2022-12-22,West,Canada,Store_048,Classic Coffee Bar,Milk,Bars,7,19.63,137.41,2.05,Holiday Promo,In-store,Corporate
+CH20220721,2023-07-26,North,UK,Store_036,Classic Coffee Bite,Dark,Seasonal,5,4.92,24.6,4.56,None,In-store,Consumer
+CH20220722,2022-01-12,Central,Germany,Store_022,Crunchy Coffee Box,Dark,Bars,3,6.14,18.42,5.76,None,Online,Retailer
+CH20220723,2023-10-23,North,India,Store_039,Crunchy Raisin Bite,White,Seasonal,11,17.48,192.28,-5.48,None,Online,Consumer
+CH20220724,2023-09-09,East,Canada,Store_032,Silky Coconut Bar,Milk,Bars,12,3.34,40.08,7.15,Summer Sale,Online,Consumer
+CH20220725,2023-10-13,South,USA,Store_034,Classic Raisin Truffle,White,Bars,9,20.44,183.96,1.89,None,Online,Consumer
+CH20220726,2022-11-23,East,Canada,Store_027,Silky Strawberry Truffle,Milk,Bars,6,8.49,50.94,-5.08,Clearance,Online,Consumer
+CH20220727,2023-03-30,North,Australia,Store_014,Premium Coffee Bundle,Milk,Gifts,5,22.71,113.55,-2.72,None,In-store,Consumer
+CH20220728,2023-03-24,North,Canada,Store_049,Silky Strawberry Bar,Milk,Seasonal,11,15.0,165.0,59.46,None,In-store,Consumer
+CH20220729,2022-01-19,Central,Australia,Store_008,Premium Strawberry Bite,Milk,Boxes,11,7.75,85.25,30.2,None,In-store,Corporate
+CH20220730,2023-05-15,East,Australia,Store_003,Premium Coffee Truffle,Milk,Bars,7,5.31,37.17,5.34,None,In-store,Retailer
+CH20220731,2023-06-10,East,Australia,Store_035,Premium Orange Truffle,Dark,Seasonal,6,23.27,139.62,13.81,Summer Sale,In-store,Consumer
+CH20220732,2024-11-19,South,Germany,Store_033,Silky Orange Bundle,Dark,Gifts,11,6.77,74.47,5.23,None,Online,Retailer
+CH20220733,2023-01-30,South,Canada,Store_021,Classic Orange Box,Dark,Boxes,9,15.69,141.21,21.27,None,In-store,Consumer
+CH20220734,2024-12-28,North,Australia,Store_001,Classic Almond Box,Dark,Boxes,11,13.59,149.49,47.78,None,In-store,Consumer
+CH20220735,2024-05-18,North,USA,Store_007,Silky Strawberry Truffle,White,Truffles,11,7.73,85.03,-6.39,Buy1Get1,In-store,Consumer
+CH20220736,2022-05-28,West,Australia,Store_048,Classic Strawberry Bundle,Dark,Truffles,12,9.01,108.12,-1.43,None,Online,Consumer
+CH20220737,2023-11-11,East,India,Store_003,Classic Almond Bite,Dark,Boxes,5,22.72,113.6,-4.23,Summer Sale,In-store,Corporate
+CH20220738,2022-05-25,North,USA,Store_037,Premium Almond Box,Milk,Truffles,8,17.32,138.56,50.52,None,In-store,Consumer
+CH20220739,2024-04-08,North,UK,Store_028,Classic Hazelnut Bundle,Milk,Bars,9,24.94,224.46,36.45,Summer Sale,In-store,Consumer
+CH20220740,2022-01-13,Central,Australia,Store_042,Crunchy Caramel Bite,Dark,Seasonal,1,1.68,1.68,0.64,Buy1Get1,Online,Consumer
+CH20220741,2022-05-29,West,Canada,Store_023,Classic Mint Truffle,Milk,Gifts,10,18.65,186.5,44.62,None,Online,Retailer
+CH20220742,2022-06-27,North,Germany,Store_019,Premium Raisin Truffle,Milk,Bars,8,26.64,213.12,57.44,None,In-store,Retailer
+CH20220743,2022-11-17,East,USA,Store_035,Classic Coffee Bundle,White,Truffles,9,1.1,9.9,2.55,Buy1Get1,Online,Retailer
+CH20220744,2023-08-28,East,USA,Store_041,Premium Mint Box,White,Gifts,1,9.91,9.91,0.69,None,In-store,Consumer
+CH20220745,2022-10-17,Central,India,Store_008,Classic Hazelnut Box,White,Seasonal,7,10.83,75.81,24.05,Loyalty Offer,In-store,Consumer
+CH20220746,2022-06-24,Central,USA,Store_020,Crunchy Coconut Box,White,Gifts,4,27.92,111.68,-7.72,None,In-store,Consumer
+CH20220747,2024-04-25,Central,Canada,Store_042,Classic Strawberry Box,Dark,Boxes,4,5.19,20.76,7.97,None,In-store,Consumer
+CH20220748,2023-06-02,North,India,Store_013,Classic Raisin Box,White,Seasonal,1,14.55,14.55,3.36,Summer Sale,Online,Consumer
+CH20220749,2024-08-02,Central,Canada,Store_042,Classic Almond Bite,Milk,Bars,5,27.21,136.05,42.0,Summer Sale,In-store,Consumer
+CH20220750,2022-07-21,North,Australia,Store_013,Silky Raisin Bite,Milk,Gifts,6,7.0,42.0,9.73,None,In-store,Wholesale
+CH20220751,2022-09-20,East,Australia,Store_043,Premium Sea Salt Bar,Dark,Gifts,10,26.95,269.5,95.56,None,Online,Consumer
+CH20220752,2022-05-23,North,UK,Store_013,Silky Orange Bundle,Milk,Gifts,10,6.37,63.7,-0.49,None,In-store,Wholesale
+CH20220753,2023-09-19,West,Canada,Store_045,Classic Strawberry Bundle,White,Seasonal,6,4.3,25.8,6.9,None,In-store,Consumer
+CH20220754,2023-10-10,North,USA,Store_028,Classic Hazelnut Box,Milk,Boxes,4,9.56,38.24,7.57,None,In-store,Consumer
+CH20220755,2024-06-12,Central,UK,Store_018,Classic Coffee Bundle,White,Gifts,8,16.76,134.08,47.09,None,Online,Corporate
+CH20220756,2024-08-05,South,UK,Store_029,Crunchy Raisin Bite,Milk,Truffles,9,28.0,252.0,78.24,Holiday Promo,Online,Wholesale
+CH20220757,2022-08-11,North,Australia,Store_012,Crunchy Caramel Bar,Dark,Gifts,3,12.47,37.41,2.37,None,Online,Wholesale
+CH20220758,2023-02-07,Central,Australia,Store_017,Crunchy Sea Salt Bar,Dark,Bars,1,3.85,3.85,0.73,None,In-store,Retailer
+CH20220759,2024-11-04,East,India,Store_041,Silky Raisin Bite,White,Truffles,10,7.07,70.7,-4.69,Holiday Promo,Online,Consumer
+CH20220760,2023-03-12,East,Canada,Store_003,Premium Almond Box,White,Seasonal,8,20.03,160.24,26.62,None,In-store,Consumer
+CH20220761,2022-11-01,South,Germany,Store_024,Premium Caramel Truffle,White,Gifts,3,9.45,28.35,10.47,Summer Sale,Online,Consumer
+CH20220762,2024-08-09,South,Canada,Store_033,Classic Orange Bite,Milk,Gifts,9,29.12,262.08,30.3,None,In-store,Consumer
+CH20220763,2022-01-22,East,USA,Store_043,Crunchy Caramel Truffle,White,Boxes,9,21.01,189.09,24.39,None,Online,Consumer
+CH20220764,2022-10-15,South,USA,Store_029,Classic Raisin Bar,White,Seasonal,11,17.67,194.37,15.47,Summer Sale,Online,Consumer
+CH20220765,2022-10-27,West,Australia,Store_048,Silky Orange Bite,Milk,Bars,4,11.04,44.16,3.59,Summer Sale,In-store,Consumer
+CH20220766,2024-09-25,South,India,Store_015,Premium Almond Truffle,Milk,Boxes,1,3.27,3.27,0.44,None,Online,Consumer
+CH20220767,2023-02-28,South,UK,Store_034,Premium Raisin Bundle,Milk,Truffles,1,11.92,11.92,3.63,Summer Sale,In-store,Consumer
+CH20220768,2022-03-23,Central,UK,Store_042,Classic Mint Box,White,Seasonal,11,9.66,106.26,38.92,None,Online,Corporate
+CH20220769,2023-07-15,West,UK,Store_048,Silky Raisin Bite,White,Seasonal,3,16.32,48.96,-4.1,None,In-store,Consumer
+CH20220770,2024-02-11,Central,Germany,Store_042,Premium Coconut Bite,White,Bars,9,19.97,179.73,69.3,Holiday Promo,Online,Consumer
+CH20220771,2023-05-31,West,USA,Store_025,Silky Coffee Truffle,Milk,Gifts,6,13.0,78.0,-3.26,Holiday Promo,Online,Corporate
+CH20220772,2024-09-24,East,Canada,Store_031,Classic Hazelnut Box,White,Boxes,8,3.04,24.32,1.88,Holiday Promo,In-store,Wholesale
+CH20220773,2022-12-06,South,India,Store_015,Silky Coffee Box,White,Gifts,4,24.59,98.36,20.25,None,In-store,Consumer
+CH20220774,2022-11-04,North,USA,Store_012,Premium Coconut Truffle,White,Bars,11,11.16,122.76,13.08,Buy1Get1,Online,Consumer
+CH20220775,2023-04-17,East,UK,Store_027,Crunchy Coffee Bundle,Dark,Truffles,11,12.34,135.74,-1.24,None,Online,Consumer
+CH20220776,2024-09-07,East,USA,Store_031,Crunchy Hazelnut Box,Dark,Truffles,1,13.04,13.04,-0.21,Clearance,In-store,Consumer
+CH20220777,2023-05-15,East,USA,Store_003,Silky Raisin Box,White,Boxes,3,15.47,46.41,12.33,Loyalty Offer,In-store,Wholesale
+CH20220778,2024-11-15,East,Canada,Store_003,Classic Strawberry Truffle,Dark,Boxes,5,28.08,140.4,50.29,Holiday Promo,Online,Consumer
+CH20220779,2023-01-04,South,Germany,Store_034,Crunchy Hazelnut Bite,White,Bars,12,22.77,273.24,45.26,Buy1Get1,In-store,Corporate
+CH20220780,2023-08-04,South,USA,Store_006,Silky Sea Salt Bundle,White,Truffles,8,24.87,198.96,-5.33,Summer Sale,In-store,Wholesale
+CH20220781,2022-12-16,South,Germany,Store_015,Crunchy Hazelnut Bite,Dark,Seasonal,3,13.39,40.17,3.6,Clearance,In-store,Wholesale
+CH20220782,2024-11-12,Central,USA,Store_017,Crunchy Strawberry Bar,White,Gifts,8,14.93,119.44,18.76,None,In-store,Consumer
+CH20220783,2022-05-21,South,Germany,Store_015,Premium Raisin Bite,Dark,Bars,1,1.95,1.95,0.07,None,Online,Retailer
+CH20220784,2023-02-19,South,Canada,Store_034,Crunchy Mint Bar,Milk,Boxes,10,12.34,123.4,32.6,None,Online,Wholesale
+CH20220785,2022-07-17,North,Germany,Store_012,Crunchy Caramel Truffle,White,Bars,9,28.45,256.05,25.63,Summer Sale,In-store,Retailer
+CH20220786,2024-10-27,North,India,Store_049,Classic Orange Bite,Milk,Boxes,10,1.55,15.5,3.13,Buy1Get1,Online,Consumer
+CH20220787,2022-01-03,Central,Australia,Store_050,Crunchy Almond Box,Milk,Seasonal,7,28.21,197.47,-1.86,Holiday Promo,In-store,Consumer
+CH20220788,2024-01-29,East,Australia,Store_003,Silky Strawberry Bar,Milk,Boxes,8,16.76,134.08,14.56,None,In-store,Consumer
+CH20220789,2024-02-20,West,Canada,Store_023,Crunchy Strawberry Bundle,White,Seasonal,2,22.91,45.82,15.99,None,In-store,Consumer
+CH20220790,2024-05-21,North,UK,Store_009,Silky Orange Truffle,Dark,Bars,5,1.28,6.4,1.48,Holiday Promo,In-store,Consumer
+CH20220791,2024-04-16,Central,USA,Store_017,Classic Hazelnut Box,White,Bars,10,1.49,14.9,4.73,Loyalty Offer,In-store,Consumer
+CH20220792,2024-12-06,Central,Canada,Store_008,Classic Hazelnut Box,Milk,Boxes,12,26.16,313.92,114.03,None,In-store,Consumer
+CH20220793,2023-10-09,East,UK,Store_027,Classic Mint Truffle,Dark,Truffles,11,17.56,193.16,18.63,None,In-store,Consumer
+CH20220794,2023-06-04,Central,Canada,Store_017,Silky Caramel Bite,White,Gifts,10,23.79,237.9,12.66,None,In-store,Consumer
+CH20220795,2023-07-19,North,Germany,Store_044,Crunchy Coconut Bite,Dark,Truffles,9,29.23,263.07,45.27,None,Online,Consumer
+CH20220796,2024-09-15,North,UK,Store_012,Silky Coconut Bite,White,Truffles,5,27.2,136.0,11.88,None,In-store,Consumer
+CH20220797,2023-09-21,North,UK,Store_037,Crunchy Raisin Bite,White,Truffles,12,25.11,301.32,91.25,None,In-store,Wholesale
+CH20220798,2022-10-10,East,India,Store_043,Crunchy Coconut Box,Dark,Truffles,12,27.97,335.64,-17.56,None,In-store,Wholesale
+CH20220799,2022-11-28,North,USA,Store_007,Silky Coffee Bar,Milk,Gifts,9,3.24,29.16,0.16,Summer Sale,In-store,Consumer
+CH20220800,2022-04-17,West,Germany,Store_011,Crunchy Sea Salt Truffle,Dark,Bars,3,13.71,41.13,2.76,None,In-store,Consumer
+CH20220801,2024-08-23,North,Germany,Store_039,Classic Orange Truffle,Dark,Gifts,4,17.5,70.0,21.19,Summer Sale,In-store,Consumer
+CH20220802,2024-01-30,South,Canada,Store_006,Classic Caramel Bundle,White,Truffles,7,8.63,60.41,4.87,None,Online,Consumer
+CH20220803,2024-12-03,North,Australia,Store_019,Crunchy Hazelnut Truffle,Dark,Boxes,11,1.81,19.91,1.91,Buy1Get1,In-store,Consumer
+CH20220804,2024-10-09,South,India,Store_029,Premium Hazelnut Box,White,Seasonal,5,8.39,41.95,14.39,Clearance,In-store,Consumer
+CH20220805,2023-02-03,East,Canada,Store_003,Silky Coffee Bar,White,Boxes,10,12.81,128.1,2.6,Buy1Get1,Online,Corporate
+CH20220806,2022-12-14,North,India,Store_044,Premium Coconut Truffle,Dark,Bars,3,24.87,74.61,7.35,None,Online,Consumer
+CH20220807,2022-06-27,Central,Germany,Store_018,Premium Coconut Bar,White,Truffles,7,20.4,142.8,5.04,None,Online,Consumer
+CH20220808,2023-02-15,South,India,Store_034,Crunchy Strawberry Bite,White,Bars,2,29.66,59.32,23.05,Summer Sale,Online,Consumer
+CH20220809,2023-08-06,North,Canada,Store_047,Silky Raisin Bundle,Milk,Gifts,5,26.09,130.45,5.83,None,Online,Consumer
+CH20220810,2023-04-09,North,USA,Store_039,Silky Almond Box,Milk,Seasonal,1,13.28,13.28,0.87,Holiday Promo,Online,Consumer
+CH20220811,2023-06-19,North,Germany,Store_012,Silky Mint Bundle,Dark,Seasonal,2,28.09,56.18,13.74,Summer Sale,In-store,Corporate
+CH20220812,2024-10-27,North,UK,Store_019,Classic Mint Bundle,White,Gifts,9,1.27,11.43,3.53,None,Online,Retailer
+CH20220813,2023-05-28,West,Germany,Store_045,Premium Raisin Box,White,Truffles,4,9.39,37.56,0.19,Summer Sale,In-store,Wholesale
+CH20220814,2023-11-27,Central,Germany,Store_050,Crunchy Orange Bundle,Milk,Seasonal,1,3.8,3.8,-0.14,Loyalty Offer,Online,Wholesale
+CH20220815,2024-09-14,Central,UK,Store_008,Classic Almond Truffle,Milk,Boxes,11,10.27,112.97,26.91,Holiday Promo,Online,Corporate
+CH20220816,2023-04-16,South,Germany,Store_021,Premium Coconut Bar,White,Seasonal,1,17.6,17.6,2.02,None,Online,Consumer
+CH20220817,2023-06-24,South,UK,Store_016,Classic Orange Bite,Milk,Gifts,2,21.02,42.04,0.7,Holiday Promo,Online,Consumer
+CH20220818,2023-01-01,East,UK,Store_031,Premium Coconut Bar,Dark,Seasonal,5,2.55,12.75,-0.44,Holiday Promo,Online,Consumer
+CH20220819,2023-01-10,West,Australia,Store_048,Classic Raisin Bite,Milk,Boxes,4,22.24,88.96,6.29,None,Online,Consumer
+CH20220820,2023-05-11,Central,USA,Store_017,Premium Caramel Bite,Dark,Boxes,10,14.39,143.9,-13.41,None,In-store,Consumer
+CH20220821,2023-12-31,Central,India,Store_010,Classic Coffee Bar,Dark,Truffles,10,19.24,192.4,21.78,None,In-store,Consumer
+CH20220822,2022-01-14,North,Canada,Store_049,Classic Sea Salt Bar,Milk,Gifts,10,20.18,201.8,77.22,None,Online,Consumer
+CH20220823,2023-10-08,East,Canada,Store_032,Premium Orange Bar,Milk,Boxes,9,17.27,155.43,23.34,None,In-store,Consumer
+CH20220824,2023-07-28,Central,USA,Store_026,Crunchy Coconut Truffle,White,Boxes,1,10.76,10.76,3.86,None,In-store,Corporate
+CH20220825,2024-12-12,North,Germany,Store_028,Silky Strawberry Bite,Dark,Seasonal,6,9.37,56.22,9.15,Buy1Get1,Online,Corporate
+CH20220826,2024-03-17,North,USA,Store_044,Silky Almond Truffle,Dark,Seasonal,8,20.55,164.4,39.43,Loyalty Offer,In-store,Consumer
+CH20220827,2023-10-09,West,India,Store_045,Classic Hazelnut Bite,White,Boxes,7,8.74,61.18,0.55,Buy1Get1,Online,Consumer
+CH20220828,2022-07-26,South,UK,Store_021,Crunchy Caramel Box,Milk,Boxes,9,1.27,11.43,3.02,None,Online,Consumer
+CH20220829,2023-06-23,South,UK,Store_016,Silky Orange Bar,White,Gifts,6,10.81,64.86,-2.12,None,Online,Retailer
+CH20220830,2023-01-12,East,Germany,Store_032,Premium Hazelnut Bite,Milk,Gifts,6,19.77,118.62,-5.73,None,Online,Corporate
+CH20220831,2024-03-31,Central,Germany,Store_018,Classic Raisin Box,White,Boxes,10,4.25,42.5,-4.25,Buy1Get1,In-store,Consumer
+CH20220832,2023-04-14,North,Australia,Store_007,Premium Almond Bundle,Dark,Seasonal,7,1.18,8.26,1.41,Clearance,Online,Consumer
+CH20220833,2024-02-20,North,USA,Store_013,Crunchy Strawberry Bundle,Dark,Truffles,1,15.82,15.82,-0.91,None,In-store,Consumer
+CH20220834,2022-12-28,East,Germany,Store_027,Classic Coffee Bundle,White,Seasonal,9,12.15,109.35,2.2,None,In-store,Consumer
+CH20220835,2023-10-09,East,UK,Store_032,Premium Sea Salt Bundle,White,Seasonal,1,5.97,5.97,2.35,None,In-store,Wholesale
+CH20220836,2024-03-26,North,Australia,Store_007,Classic Coconut Box,Dark,Boxes,5,29.87,149.35,28.58,Summer Sale,In-store,Consumer
+CH20220837,2024-09-02,East,India,Store_041,Silky Almond Bar,White,Gifts,5,12.56,62.8,14.84,Buy1Get1,In-store,Consumer
+CH20220838,2024-01-10,South,Canada,Store_024,Silky Coconut Truffle,Milk,Gifts,1,19.27,19.27,-0.69,Holiday Promo,Online,Corporate
+CH20220839,2024-04-23,Central,UK,Store_008,Crunchy Orange Bite,White,Boxes,10,22.8,228.0,76.71,None,Online,Consumer
+CH20220840,2022-12-24,Central,UK,Store_050,Premium Coconut Bar,Milk,Seasonal,8,6.25,50.0,-4.36,None,In-store,Consumer
+CH20220841,2024-07-04,South,Germany,Store_006,Crunchy Caramel Truffle,Milk,Truffles,11,25.62,281.82,-0.53,None,Online,Consumer
+CH20220842,2022-10-24,West,Australia,Store_011,Premium Strawberry Box,Milk,Seasonal,10,14.77,147.7,28.47,None,In-store,Consumer
+CH20220843,2024-04-08,South,India,Store_005,Classic Coconut Box,Milk,Boxes,6,3.88,23.28,4.49,None,In-store,Consumer
+CH20220844,2023-10-11,Central,UK,Store_042,Crunchy Coffee Box,Milk,Seasonal,11,24.75,272.25,-21.57,None,Online,Consumer
+CH20220845,2024-03-20,Central,Germany,Store_018,Crunchy Raisin Bundle,Milk,Seasonal,9,9.79,88.11,18.22,Clearance,Online,Consumer
+CH20220846,2024-07-11,East,USA,Store_027,Classic Raisin Truffle,Dark,Boxes,12,22.12,265.44,21.88,Holiday Promo,In-store,Consumer
+CH20220847,2023-04-26,East,UK,Store_043,Crunchy Coconut Bar,White,Bars,4,21.29,85.16,15.18,None,Online,Consumer
+CH20220848,2022-12-08,Central,India,Store_026,Classic Orange Bundle,Dark,Truffles,9,10.02,90.18,-6.45,Summer Sale,Online,Consumer
+CH20220849,2022-04-21,North,Germany,Store_002,Silky Coffee Bundle,Dark,Bars,5,20.53,102.65,10.06,Summer Sale,In-store,Consumer
+CH20220850,2022-11-15,South,Australia,Store_006,Premium Raisin Bundle,Milk,Boxes,4,28.09,112.36,2.86,None,In-store,Retailer
+CH20220851,2023-08-05,South,Australia,Store_029,Classic Coffee Truffle,Dark,Seasonal,3,11.83,35.49,-2.45,None,In-store,Consumer
+CH20220852,2022-02-28,East,Australia,Store_003,Premium Coconut Box,Milk,Truffles,8,20.02,160.16,63.88,None,In-store,Consumer
+CH20220853,2023-07-12,North,Germany,Store_036,Classic Coffee Bundle,White,Seasonal,3,4.16,12.48,4.26,None,In-store,Corporate
+CH20220854,2024-07-24,East,Australia,Store_041,Crunchy Sea Salt Truffle,White,Truffles,9,13.71,123.39,27.65,None,Online,Retailer
+CH20220855,2024-12-29,Central,UK,Store_020,Silky Orange Bite,White,Boxes,2,19.74,39.48,14.9,None,In-store,Consumer
+CH20220856,2024-06-23,Central,UK,Store_020,Silky Caramel Bar,Milk,Boxes,5,17.79,88.95,8.96,None,In-store,Consumer
+CH20220857,2022-01-22,North,Canada,Store_001,Crunchy Coconut Bundle,Dark,Gifts,5,5.55,27.75,7.41,None,In-store,Consumer
+CH20220858,2024-08-18,East,India,Store_035,Crunchy Mint Box,Milk,Truffles,5,18.18,90.9,30.54,Holiday Promo,In-store,Wholesale
+CH20220859,2022-01-19,Central,Germany,Store_050,Premium Orange Bundle,White,Boxes,1,16.58,16.58,-1.0,Holiday Promo,Online,Consumer
+CH20220860,2024-02-05,North,Germany,Store_013,Silky Coconut Bite,Milk,Truffles,4,9.45,37.8,-1.07,None,In-store,Consumer
+CH20220861,2022-12-01,Central,Australia,Store_046,Crunchy Almond Bar,Milk,Truffles,4,3.15,12.6,4.66,Summer Sale,In-store,Wholesale
+CH20220862,2023-06-23,South,Germany,Store_006,Crunchy Sea Salt Bar,Dark,Seasonal,10,3.14,31.4,4.35,Holiday Promo,Online,Corporate
+CH20220863,2023-07-11,North,Australia,Store_019,Crunchy Coconut Bar,White,Gifts,7,8.89,62.23,23.05,None,Online,Retailer
+CH20220864,2023-01-21,South,USA,Store_005,Classic Coffee Bundle,Milk,Bars,11,5.97,65.67,17.14,None,In-store,Consumer
+CH20220865,2024-07-21,East,Germany,Store_040,Premium Almond Bundle,White,Seasonal,8,17.75,142.0,52.25,Buy1Get1,In-store,Wholesale
+CH20220866,2023-01-20,South,India,Store_021,Classic Strawberry Bite,Dark,Seasonal,1,28.56,28.56,-2.54,Loyalty Offer,In-store,Wholesale
+CH20220867,2023-01-16,North,UK,Store_007,Premium Almond Bite,Dark,Truffles,12,8.99,107.88,-3.66,None,Online,Consumer
+CH20220868,2022-01-17,South,India,Store_015,Classic Strawberry Bite,Dark,Truffles,4,2.39,9.56,1.91,Clearance,In-store,Consumer
+CH20220869,2023-12-02,East,UK,Store_027,Silky Mint Truffle,Milk,Truffles,12,13.72,164.64,-12.48,Summer Sale,Online,Consumer
+CH20220870,2022-03-06,Central,India,Store_022,Crunchy Coconut Truffle,Dark,Bars,5,11.11,55.55,16.66,Holiday Promo,Online,Consumer
+CH20220871,2024-03-14,South,Canada,Store_005,Silky Orange Bar,Dark,Boxes,5,23.7,118.5,23.61,None,Online,Consumer
+CH20220872,2024-02-21,North,India,Store_001,Crunchy Raisin Box,White,Boxes,7,18.47,129.29,1.32,Holiday Promo,In-store,Consumer
+CH20220873,2024-06-26,South,Australia,Store_016,Classic Caramel Bite,Dark,Truffles,12,2.54,30.48,6.16,Summer Sale,In-store,Consumer
+CH20220874,2022-07-12,South,Australia,Store_034,Premium Hazelnut Bite,Milk,Truffles,11,20.26,222.86,-13.36,None,In-store,Consumer
+CH20220875,2023-10-02,South,USA,Store_021,Crunchy Sea Salt Box,White,Bars,12,6.71,80.52,7.52,None,In-store,Consumer
+CH20220876,2024-12-02,Central,UK,Store_008,Silky Orange Bite,White,Gifts,4,14.91,59.64,5.45,Summer Sale,In-store,Consumer
+CH20220877,2024-01-09,South,Australia,Store_004,Premium Caramel Bar,Dark,Boxes,11,2.61,28.71,-1.85,Holiday Promo,In-store,Wholesale
+CH20220878,2024-06-08,South,India,Store_021,Classic Coconut Truffle,Milk,Seasonal,2,17.09,34.18,12.98,None,In-store,Consumer
+CH20220879,2024-03-21,South,India,Store_016,Classic Sea Salt Bar,White,Truffles,12,6.21,74.52,12.72,Holiday Promo,In-store,Retailer
+CH20220880,2022-11-14,South,India,Store_024,Premium Sea Salt Bite,Dark,Truffles,2,25.39,50.78,2.45,None,In-store,Consumer
+CH20220881,2023-11-25,North,Australia,Store_049,Classic Almond Bar,Dark,Gifts,11,4.4,48.4,7.71,None,In-store,Retailer
+CH20220882,2022-11-12,West,Canada,Store_045,Classic Mint Truffle,Dark,Truffles,4,20.78,83.12,31.13,None,In-store,Consumer
+CH20220883,2023-10-11,North,Australia,Store_036,Crunchy Coconut Bite,Milk,Truffles,12,3.04,36.48,-3.57,Buy1Get1,Online,Consumer
+CH20220884,2023-01-31,North,Australia,Store_002,Premium Raisin Box,Milk,Boxes,5,15.1,75.5,8.13,None,In-store,Consumer
+CH20220885,2022-03-22,East,Australia,Store_032,Silky Sea Salt Truffle,White,Gifts,9,3.67,33.03,12.5,Holiday Promo,Online,Consumer
+CH20220886,2024-09-30,North,Canada,Store_013,Classic Raisin Truffle,White,Gifts,6,12.28,73.68,1.36,None,In-store,Corporate
+CH20220887,2024-08-17,Central,Canada,Store_018,Silky Coconut Box,Dark,Bars,9,20.58,185.22,32.13,None,Online,Consumer
+CH20220888,2022-11-14,South,UK,Store_029,Premium Almond Truffle,White,Gifts,8,8.99,71.92,5.39,Summer Sale,Online,Consumer
+CH20220889,2022-01-02,Central,Australia,Store_050,Silky Mint Bundle,Milk,Boxes,1,26.33,26.33,8.3,None,In-store,Consumer
+CH20220890,2024-01-16,Central,Canada,Store_050,Premium Sea Salt Box,Milk,Bars,11,29.36,322.96,-3.09,Summer Sale,In-store,Corporate
+CH20220891,2024-03-04,North,Canada,Store_013,Crunchy Orange Bundle,Milk,Seasonal,3,13.06,39.18,7.41,Summer Sale,Online,Wholesale
+CH20220892,2023-08-03,South,Germany,Store_021,Crunchy Sea Salt Bundle,Milk,Bars,2,2.54,5.08,1.25,None,In-store,Consumer
+CH20220893,2024-12-07,East,India,Store_043,Classic Sea Salt Box,Dark,Boxes,1,12.56,12.56,2.01,Loyalty Offer,In-store,Corporate
+CH20220894,2023-02-18,North,Germany,Store_007,Classic Raisin Bundle,Dark,Bars,10,12.36,123.6,-4.14,None,Online,Wholesale
+CH20220895,2024-03-06,East,Germany,Store_043,Silky Coffee Bundle,White,Seasonal,5,27.29,136.45,54.0,None,In-store,Corporate
+CH20220896,2022-04-11,South,USA,Store_024,Crunchy Caramel Bar,White,Bars,1,14.93,14.93,1.63,None,In-store,Consumer
+CH20220897,2023-03-04,Central,Germany,Store_042,Classic Orange Bar,Milk,Bars,6,5.51,33.06,4.49,Holiday Promo,In-store,Consumer
+CH20220898,2024-05-01,South,Australia,Store_024,Classic Sea Salt Bundle,White,Gifts,9,22.47,202.23,-17.67,None,Online,Consumer
+CH20220899,2022-03-25,North,India,Store_047,Premium Mint Truffle,Dark,Boxes,9,8.43,75.87,18.78,Holiday Promo,Online,Corporate
+CH20220900,2022-07-18,North,Australia,Store_007,Premium Caramel Bundle,White,Truffles,4,18.62,74.48,10.73,None,In-store,Consumer
+CH20220901,2023-01-31,South,Australia,Store_034,Premium Sea Salt Bite,White,Boxes,9,18.3,164.7,25.83,None,In-store,Consumer
+CH20220902,2024-04-30,West,India,Store_048,Crunchy Raisin Box,White,Seasonal,6,9.14,54.84,14.66,None,In-store,Retailer
+CH20220903,2024-07-28,West,Australia,Store_045,Silky Caramel Bundle,Dark,Boxes,3,5.89,17.67,2.4,None,Online,Consumer
+CH20220904,2024-04-02,South,UK,Store_033,Crunchy Almond Bite,Dark,Seasonal,10,12.7,127.0,20.41,Clearance,In-store,Consumer
+CH20220905,2024-06-26,West,UK,Store_023,Silky Coconut Bar,Milk,Gifts,7,25.96,181.72,34.26,Clearance,In-store,Wholesale
+CH20220906,2024-05-31,North,UK,Store_047,Crunchy Caramel Bar,Dark,Seasonal,9,13.35,120.15,33.03,Clearance,In-store,Consumer
+CH20220907,2023-03-15,West,Canada,Store_025,Crunchy Coconut Bar,Milk,Gifts,8,8.65,69.2,-0.05,None,In-store,Consumer
+CH20220908,2024-07-05,Central,India,Store_026,Crunchy Strawberry Bar,Dark,Gifts,10,17.97,179.7,20.35,Holiday Promo,In-store,Consumer
+CH20220909,2022-02-03,South,USA,Store_034,Premium Mint Truffle,Dark,Gifts,4,5.82,23.28,3.7,None,In-store,Consumer
+CH20220910,2023-03-16,South,India,Store_021,Crunchy Raisin Truffle,White,Gifts,9,24.51,220.59,-20.53,Holiday Promo,Online,Corporate
+CH20220911,2024-11-13,North,Canada,Store_036,Silky Raisin Box,Dark,Bars,1,28.04,28.04,-2.52,None,Online,Consumer
+CH20220912,2024-07-31,West,USA,Store_023,Classic Strawberry Bar,Milk,Gifts,10,17.29,172.9,40.03,Buy1Get1,Online,Retailer
+CH20220913,2023-05-27,South,UK,Store_015,Premium Mint Box,Dark,Seasonal,7,21.83,152.81,6.66,Clearance,In-store,Consumer
+CH20220914,2023-03-22,North,India,Store_047,Crunchy Strawberry Bar,Milk,Truffles,3,27.0,81.0,2.28,None,In-store,Wholesale
+CH20220915,2024-09-26,West,Australia,Store_045,Silky Raisin Truffle,Dark,Seasonal,11,15.4,169.4,40.22,None,Online,Corporate
+CH20220916,2023-09-08,East,Australia,Store_003,Silky Raisin Truffle,Milk,Bars,1,9.93,9.93,1.05,None,Online,Consumer
+CH20220917,2023-11-16,West,Germany,Store_023,Silky Caramel Box,Dark,Boxes,12,28.09,337.08,17.42,Summer Sale,Online,Corporate
+CH20220918,2022-01-24,East,Australia,Store_041,Premium Raisin Truffle,Dark,Gifts,9,29.0,261.0,25.26,None,Online,Corporate
+CH20220919,2022-03-26,South,Canada,Store_021,Silky Coconut Bundle,Dark,Gifts,9,17.59,158.31,0.54,None,In-store,Consumer
+CH20220920,2023-03-29,Central,India,Store_010,Crunchy Orange Truffle,White,Truffles,8,19.64,157.12,42.83,None,In-store,Consumer
+CH20220921,2024-10-30,South,USA,Store_006,Silky Sea Salt Bar,Milk,Truffles,3,6.6,19.8,5.78,Clearance,In-store,Corporate
+CH20220922,2022-09-28,Central,India,Store_022,Silky Orange Box,White,Bars,9,26.99,242.91,78.48,None,Online,Consumer
+CH20220923,2024-03-28,Central,India,Store_017,Silky Hazelnut Truffle,White,Truffles,12,10.71,128.52,-8.84,None,In-store,Consumer
+CH20220924,2022-09-25,North,USA,Store_049,Silky Orange Bite,White,Boxes,8,10.05,80.4,24.47,Clearance,In-store,Wholesale
+CH20220925,2024-03-20,Central,Canada,Store_042,Premium Hazelnut Bar,White,Seasonal,12,25.83,309.96,87.51,None,Online,Retailer
+CH20220926,2024-12-09,South,USA,Store_016,Classic Almond Bite,Milk,Truffles,6,20.73,124.38,8.19,None,Online,Consumer
+CH20220927,2022-07-03,Central,Australia,Store_008,Silky Caramel Bar,Milk,Gifts,6,4.3,25.8,1.45,Summer Sale,Online,Consumer
+CH20220928,2023-01-26,South,UK,Store_021,Crunchy Hazelnut Truffle,White,Bars,5,28.61,143.05,9.21,Buy1Get1,Online,Wholesale
+CH20220929,2022-12-13,West,Canada,Store_023,Silky Sea Salt Bite,White,Boxes,8,28.42,227.36,12.84,Clearance,In-store,Corporate
+CH20220930,2022-04-02,South,USA,Store_015,Crunchy Mint Bar,Milk,Boxes,12,22.47,269.64,64.41,None,Online,Consumer
+CH20220931,2022-06-25,Central,Australia,Store_008,Classic Sea Salt Bite,Dark,Seasonal,3,2.37,7.11,1.84,None,Online,Consumer
+CH20220932,2023-08-13,North,UK,Store_001,Crunchy Mint Truffle,Dark,Gifts,8,5.71,45.68,14.54,None,In-store,Corporate
+CH20220933,2024-08-22,North,UK,Store_002,Premium Hazelnut Bite,White,Seasonal,4,15.72,62.88,12.71,None,Online,Wholesale
+CH20220934,2023-02-22,East,Canada,Store_035,Crunchy Coconut Truffle,Milk,Seasonal,8,21.51,172.08,-8.14,Summer Sale,Online,Corporate
+CH20220935,2022-10-17,West,Australia,Store_045,Crunchy Orange Box,Dark,Truffles,10,11.4,114.0,38.72,Buy1Get1,In-store,Consumer
+CH20220936,2024-12-14,East,UK,Store_003,Classic Coconut Bite,Dark,Gifts,4,26.68,106.72,-8.15,Loyalty Offer,Online,Consumer
+CH20220937,2023-07-10,South,Germany,Store_004,Crunchy Almond Truffle,Dark,Bars,7,8.7,60.9,1.49,Loyalty Offer,In-store,Corporate
+CH20220938,2023-07-10,East,Australia,Store_043,Premium Coconut Truffle,Dark,Bars,5,12.28,61.4,-1.86,None,In-store,Retailer
+CH20220939,2024-03-02,South,Germany,Store_015,Silky Coffee Bar,White,Bars,6,11.58,69.48,5.46,None,In-store,Consumer
+CH20220940,2024-09-19,North,Canada,Store_039,Classic Orange Truffle,Dark,Boxes,9,26.49,238.41,36.42,None,In-store,Retailer
+CH20220941,2024-07-26,North,Australia,Store_036,Classic Caramel Bar,Dark,Boxes,9,8.1,72.9,-4.62,Buy1Get1,In-store,Consumer
+CH20220942,2023-09-17,Central,Germany,Store_022,Silky Hazelnut Bar,White,Boxes,1,13.13,13.13,3.84,None,Online,Consumer
+CH20220943,2023-12-12,North,UK,Store_044,Premium Coconut Bar,White,Gifts,4,13.03,52.12,6.72,None,Online,Consumer
+CH20220944,2024-10-23,Central,India,Store_018,Crunchy Sea Salt Bar,Milk,Truffles,1,10.17,10.17,2.01,Loyalty Offer,In-store,Retailer
+CH20220945,2023-07-28,South,USA,Store_015,Premium Strawberry Truffle,Milk,Boxes,2,10.87,21.74,-1.58,None,In-store,Consumer
+CH20220946,2024-02-22,South,Australia,Store_034,Crunchy Caramel Box,White,Boxes,7,0.81,5.67,2.03,Summer Sale,Online,Consumer
+CH20220947,2023-05-08,North,USA,Store_037,Silky Caramel Bundle,Milk,Seasonal,6,4.31,25.86,-1.71,Buy1Get1,Online,Consumer
+CH20220948,2024-07-08,East,USA,Store_035,Premium Hazelnut Truffle,White,Boxes,10,4.28,42.8,6.69,None,In-store,Consumer
+CH20220949,2023-02-19,North,UK,Store_009,Crunchy Mint Box,White,Seasonal,3,21.79,65.37,-2.92,None,Online,Consumer
+CH20220950,2024-05-30,Central,USA,Store_050,Crunchy Almond Truffle,White,Boxes,6,2.37,14.22,-0.07,None,In-store,Wholesale
+CH20220951,2022-05-19,North,Canada,Store_036,Crunchy Coffee Bundle,Dark,Boxes,6,10.76,64.56,7.88,Buy1Get1,In-store,Wholesale
+CH20220952,2022-10-26,North,India,Store_047,Crunchy Raisin Bar,Milk,Truffles,7,26.09,182.63,-17.36,Summer Sale,In-store,Retailer
+CH20220953,2023-09-14,South,Australia,Store_029,Crunchy Sea Salt Bite,White,Gifts,3,14.91,44.73,17.6,Summer Sale,In-store,Consumer
+CH20220954,2023-01-20,North,USA,Store_007,Classic Raisin Truffle,Dark,Seasonal,10,29.77,297.7,97.87,None,Online,Consumer
+CH20220955,2023-07-01,North,Canada,Store_039,Crunchy Caramel Box,Dark,Seasonal,4,1.0,4.0,0.41,None,Online,Consumer
+CH20220956,2023-04-18,North,India,Store_044,Premium Coconut Box,Dark,Truffles,3,24.96,74.88,-7.47,None,In-store,Consumer
+CH20220957,2024-10-25,North,Germany,Store_039,Crunchy Coffee Truffle,White,Gifts,3,2.79,8.37,-0.05,Holiday Promo,In-store,Consumer
+CH20220958,2024-03-04,East,Germany,Store_032,Classic Strawberry Bar,Dark,Boxes,4,11.8,47.2,15.95,Clearance,In-store,Consumer
+CH20220959,2022-03-08,East,India,Store_027,Premium Almond Bundle,Milk,Boxes,12,3.92,47.04,17.72,None,In-store,Consumer
+CH20220960,2023-02-20,North,USA,Store_049,Classic Almond Box,Dark,Truffles,10,10.16,101.6,-1.81,Summer Sale,In-store,Consumer
+CH20220961,2024-09-30,West,UK,Store_045,Silky Almond Truffle,Dark,Truffles,7,4.42,30.94,-2.0,Clearance,In-store,Wholesale
+CH20220962,2022-03-27,North,Australia,Store_039,Premium Raisin Truffle,White,Gifts,7,16.7,116.9,-7.14,Loyalty Offer,In-store,Wholesale
+CH20220963,2024-12-11,Central,Australia,Store_042,Classic Caramel Bundle,White,Bars,8,5.73,45.84,14.99,None,In-store,Corporate
+CH20220964,2024-07-24,East,USA,Store_003,Silky Coffee Truffle,White,Truffles,12,28.1,337.2,119.57,Summer Sale,Online,Consumer
+CH20220965,2022-03-22,North,Germany,Store_036,Silky Coffee Truffle,White,Bars,4,9.1,36.4,1.62,None,In-store,Consumer
+CH20220966,2023-08-20,South,Germany,Store_029,Premium Mint Truffle,Milk,Truffles,3,5.47,16.41,4.03,None,In-store,Consumer
+CH20220967,2024-05-15,North,Canada,Store_019,Classic Sea Salt Bite,White,Seasonal,3,24.06,72.18,19.47,Holiday Promo,In-store,Consumer
+CH20220968,2024-08-07,Central,Germany,Store_042,Classic Orange Bite,White,Seasonal,2,3.35,6.7,0.59,None,In-store,Consumer
+CH20220969,2023-01-04,Central,Canada,Store_050,Crunchy Mint Bite,White,Boxes,7,28.7,200.9,75.7,None,In-store,Consumer
+CH20220970,2024-04-26,South,Germany,Store_021,Classic Caramel Box,Dark,Truffles,10,12.25,122.5,45.8,None,Online,Consumer
+CH20220971,2023-02-18,West,India,Store_030,Premium Sea Salt Bundle,Milk,Boxes,12,29.45,353.4,32.09,Summer Sale,In-store,Consumer
+CH20220972,2022-09-11,South,India,Store_006,Crunchy Coffee Bar,Milk,Gifts,2,6.41,12.82,-0.35,Loyalty Offer,Online,Wholesale
+CH20220973,2024-12-08,Central,Germany,Store_046,Crunchy Strawberry Box,White,Seasonal,3,19.06,57.18,17.39,None,In-store,Consumer
+CH20220974,2024-02-15,North,Germany,Store_036,Classic Sea Salt Box,Dark,Gifts,10,19.36,193.6,15.1,None,In-store,Wholesale
+CH20220975,2022-11-04,West,USA,Store_011,Classic Raisin Bar,White,Bars,7,11.96,83.72,-2.84,None,In-store,Consumer
+CH20220976,2023-09-23,Central,Australia,Store_020,Crunchy Raisin Box,Milk,Gifts,11,19.57,215.27,43.16,Buy1Get1,In-store,Wholesale
+CH20220977,2023-01-06,Central,USA,Store_008,Premium Hazelnut Box,Dark,Seasonal,5,6.76,33.8,4.55,Summer Sale,In-store,Consumer
+CH20220978,2022-01-26,West,Germany,Store_030,Silky Mint Truffle,White,Bars,10,26.6,266.0,19.01,Buy1Get1,In-store,Corporate
+CH20220979,2024-10-07,South,USA,Store_016,Crunchy Hazelnut Bar,White,Truffles,8,10.03,80.24,-5.79,Holiday Promo,In-store,Consumer
+CH20220980,2024-04-19,South,India,Store_029,Crunchy Hazelnut Bite,White,Bars,4,3.15,12.6,-0.33,None,In-store,Retailer
+CH20220981,2023-07-24,East,Australia,Store_040,Silky Coconut Truffle,Dark,Bars,3,0.98,2.94,0.42,None,In-store,Retailer
+CH20220982,2022-10-31,South,Australia,Store_004,Premium Strawberry Bundle,Dark,Boxes,1,5.52,5.52,2.11,None,Online,Consumer
+CH20220983,2023-09-04,Central,India,Store_022,Classic Sea Salt Truffle,Dark,Truffles,3,26.63,79.89,14.14,None,In-store,Consumer
+CH20220984,2022-11-27,North,UK,Store_044,Crunchy Caramel Box,White,Seasonal,10,27.56,275.6,17.62,None,Online,Consumer
+CH20220985,2022-12-30,West,Australia,Store_030,Silky Raisin Bite,Milk,Bars,2,28.6,57.2,15.38,Holiday Promo,Online,Consumer
+CH20220986,2023-09-05,South,UK,Store_021,Premium Raisin Truffle,Dark,Truffles,9,8.31,74.79,9.91,None,Online,Retailer
+CH20220987,2022-05-13,North,Germany,Store_019,Classic Coffee Bundle,Dark,Gifts,6,13.17,79.02,5.62,Loyalty Offer,In-store,Consumer
+CH20220988,2024-12-15,East,Canada,Store_027,Premium Hazelnut Bite,White,Boxes,10,11.07,110.7,39.27,Holiday Promo,Online,Wholesale
+CH20220989,2022-04-30,North,Canada,Store_007,Crunchy Strawberry Box,White,Seasonal,2,10.78,21.56,2.52,Summer Sale,In-store,Corporate
+CH20220990,2024-09-17,North,Australia,Store_047,Crunchy Hazelnut Bundle,White,Gifts,7,28.28,197.96,41.89,Buy1Get1,Online,Wholesale
+CH20220991,2023-10-11,Central,Canada,Store_017,Silky Raisin Truffle,White,Gifts,3,12.34,37.02,-2.75,None,Online,Consumer
+CH20220992,2024-10-13,South,Australia,Store_034,Crunchy Sea Salt Box,Milk,Truffles,3,22.67,68.01,5.34,Holiday Promo,In-store,Corporate
+CH20220993,2023-04-22,Central,UK,Store_046,Classic Raisin Bundle,Dark,Bars,1,16.73,16.73,0.03,None,Online,Consumer
+CH20220994,2024-08-10,East,India,Store_041,Crunchy Strawberry Bite,Dark,Seasonal,7,7.11,49.77,19.09,Buy1Get1,Online,Consumer
+CH20220995,2024-04-27,East,UK,Store_003,Premium Strawberry Bundle,White,Boxes,1,14.67,14.67,5.12,None,Online,Consumer
+CH20220996,2023-02-17,West,UK,Store_045,Premium Almond Bar,Dark,Gifts,5,13.84,69.2,-2.65,None,In-store,Consumer
+CH20220997,2024-11-03,North,UK,Store_036,Crunchy Raisin Box,Dark,Bars,11,29.34,322.74,6.83,Buy1Get1,Online,Consumer
+CH20220998,2023-11-14,Central,Germany,Store_022,Crunchy Strawberry Bar,White,Seasonal,1,5.27,5.27,1.39,Holiday Promo,Online,Corporate
+CH20220999,2022-12-26,North,UK,Store_013,Premium Strawberry Box,White,Truffles,8,29.28,234.24,43.75,None,Online,Consumer
+CH20221000,2022-03-14,Central,USA,Store_042,Silky Orange Bite,Dark,Truffles,9,27.0,243.0,-9.8,None,Online,Consumer
